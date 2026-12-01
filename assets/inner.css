@@ -1,0 +1,16 @@
+/* Light-touch alignment of the existing inner pages with the new homepage. */
+:root { --accent: #1c4f8a; --accent-bright: #1c4f8a; }
+body { font-size: 18.5px; }
+h1, h2, h3, .site-name, .bb-name { font-family: var(--serif) !important; }
+.kicker, .meta, .note, .site-sub { font-family: var(--sans) !important; text-transform: none !important; letter-spacing: 0 !important; font-size: 15px !important; }
+.kicker { font-weight: 700; color: #8a5a00; }
+.page-hero, .article-hero { margin-top: 36px !important; }
+.prose { font-size: 19.5px; line-height: 1.7; }
+.sx-footer { margin-top: 40px; }
+.grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)) !important; }
+
+:root { --slate-deep: #13233a; color-scheme: light; }
+.about-card { background: var(--ink) !important; }
+.role, .cert-row, .cert-row *, .meta, .bb-line { font-family: var(--sans) !important; text-transform: none !important; letter-spacing: 0 !important; }
+a.back-link[href="/"] { display: none !important; }
+.about-card .role, .about-card .cert b { color: var(--amber) !important; }
