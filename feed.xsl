@@ -39,7 +39,7 @@
             <p class="kicker">RSS feed</p>
             <h1>You’re looking at this blog’s RSS feed</h1>
             <p>Nothing is broken — this page is a machine-readable list of the latest chapters from <strong>Simply Explained by Suraj</strong>, for use in a feed reader app. Prefer email? Subscribe free and get a free Online Safety 101 guide:</p>
-            <a class="cta" href="https://surajpadmakaran.github.io/#subscribe">Subscribe by email and get a free guide →</a>
+            <a class="cta" href="https://surajpadmakaran.com/#subscribe">Subscribe by email and get a free guide →</a>
           </div>
         </div>
         <main>
@@ -52,7 +52,7 @@
               </article>
             </xsl:for-each>
             <footer>
-              <p><a href="https://surajpadmakaran.github.io/">← Back to Simply Explained by Suraj</a> · A SafeGrade project · Cybersecurity, explained simply</p>
+              <p><a href="https://surajpadmakaran.com/">← Back to Simply Explained by Suraj</a> · A SafeGrade project · Cybersecurity, explained simply</p>
             </footer>
           </div>
         </main>

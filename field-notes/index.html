@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <title>Field Notes — Simply Explained by Suraj</title>
     <meta name="description" content="My professional notebook: GRC engineering and security automation, written for people who do this work." />
-    <link rel="canonical" href="https://surajpadmakaran.github.io/field-notes/" />
+    <link rel="canonical" href="https://surajpadmakaran.com/field-notes/" />
     <meta property="og:title" content="Field Notes" />
     <meta property="og:description" content="My professional notebook: GRC engineering and security automation, written for people who do this work." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://surajpadmakaran.github.io/field-notes/" />
-    <meta property="og:image" content="https://surajpadmakaran.github.io/assets/safegrade-logo-256.png" />
+    <meta property="og:url" content="https://surajpadmakaran.com/field-notes/" />
+    <meta property="og:image" content="https://surajpadmakaran.com/assets/safegrade-logo-256.png" />
     <meta name="twitter:card" content="summary" />
     <meta name="google-site-verification" content="JHg39EN6Q0Z2ERFFWdsvcEfnmvK2qFJT32i0jcmgyHM" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,7 +24,7 @@
         --line: #dde5ec; --accent: #b45309; --accent-bright: #d97706;
         --accent-soft: #fdf0dd; --radius: 14px;
       }
-      @media (prefers-color-scheme: dark) {
+      @media (prefers-color-scheme: dark) and (max-width: 0px) {
         :root {
           --bg: #0c141d; --surface: #121f2c; --surface-2: #182836;
           --ink: #e9eff6; --ink-2: #a9bccf; --ink-3: #748ba3;
@@ -191,8 +191,20 @@ a.card { text-decoration: none; color: inherit; cursor: pointer; }
       .page-hero { margin: 34px 0 8px; }
     </style>
     <script data-goatcounter="https://surajpadmakaran.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/site.css" />
+<link rel="stylesheet" href="/assets/inner.css" />
+</head>
   <body>
+<header class="sx-header" id="sx-header">
+  <div class="sx-header-in">
+    <a class="sx-brand" href="/"><img src="/assets/safegrade-logo-256.png" alt="" width="38" height="38" /><span><b>Suraj Padmakaran</b><small>Security, compliance and AI, simply explained</small></span></a>
+    <button class="sx-menu" type="button" aria-expanded="false" aria-controls="sx-nav" onclick="var h=document.getElementById('sx-header');var o=h.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu';">Menu</button>
+    <nav class="sx-nav" id="sx-nav" aria-label="Main"><a href="/chapters/">Chapters</a><a href="/ai/">AI</a><a href="/field-notes/" aria-current="page">Field notes</a><a href="/videos/">Videos</a><a href="/about/">About</a><a class="sx-sub" href="/#subscribe">Subscribe</a></nav>
+  </div>
+</header>
     <header class="masthead">
       <div class="wrap mast-in">
         <a class="lockup" href="/">
@@ -220,7 +232,7 @@ a.card { text-decoration: none; color: inherit; cursor: pointer; }
         <img class="bb-mark" src="/assets/safegrade-logo-256.png" alt="SafeGrade logo" width="42" height="42" />
         <div>
           <div class="bb-name">Simply Explained by Suraj</div>
-          <div class="bb-line">A SafeGrade project · Cybersecurity, explained simply · A new chapter every Saturday</div>
+          <div class="bb-line">A SafeGrade project · Cybersecurity, explained simply · A new chapter every week</div>
           <a href="https://buttondown.com/surajpadmakaran" target="_blank" rel="noopener">Subscribe for the next chapter &rarr;</a>
         </div>
       </div>
@@ -284,5 +296,23 @@ a.card { text-decoration: none; color: inherit; cursor: pointer; }
         else initCounters();
       })();
 </script>
-  </body>
+  <footer class="sx-footer">
+  <div class="sx-footer-in">
+    <div>
+      <h2>Suraj Padmakaran</h2>
+      <p>Security, compliance and AI explained in plain English by Suraj Padmakaran. A new chapter every week, sourced from FBI, FTC, CISA and NIST guidance. Free, no ads.</p>
+      <p>A SafeGrade project.</p>
+    </div>
+    <div>
+      <h3>Read</h3>
+      <ul><li><a href="/chapters/">All chapters</a></li><li><a href="/ai/">AI, simply explained</a></li><li><a href="/for-seniors/">For seniors</a></li><li><a href="/for-parents/">For parents</a></li><li><a href="/for-teens/">For teens</a></li><li><a href="/for-everyone/">For everyone</a></li></ul>
+    </div>
+    <div>
+      <h3>More</h3>
+      <ul><li><a href="/videos/">Videos</a></li><li><a href="/field-notes/">Field notes for practitioners</a></li><li><a href="/about/">About Suraj</a></li><li><a href="https://www.linkedin.com/in/surajpadmakaran" rel="noopener">LinkedIn</a></li><li><a href="/feed.xml">RSS feed</a></li></ul>
+    </div>
+    <p class="sx-legal">&copy; 2026 Suraj Padmakaran. All views are the author&rsquo;s own and do not represent any employer.</p>
+  </div>
+</footer>
+</body>
 </html>
