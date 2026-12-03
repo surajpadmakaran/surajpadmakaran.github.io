@@ -79,7 +79,7 @@
 .sx-row-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .sx-vids { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .sx-vid { text-decoration: none; color: var(--ink) !important; font-weight: 700; font-size: 16.5px; line-height: 1.35; }
-.sx-vid img { width: 100%; aspect-ratio: 9 / 16; max-height: 360px; object-fit: cover; border-radius: 10px; display: block; margin-bottom: 10px; background: var(--ink); }
+.sx-vid img { width: 100%; aspect-ratio: 9 / 16; max-height: 360px; object-fit: cover; object-position: top; border-radius: 10px; display: block; margin-bottom: 10px; background: var(--ink); }
 .sx-vid:hover span { text-decoration: underline; }
 
 /* about + field notes */
