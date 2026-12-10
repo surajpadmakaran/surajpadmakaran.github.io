@@ -37,7 +37,7 @@
     <p class="sx-meta"><time datetime="2026-12-09">Dec 9, 2026</time><span>8 min read</span></p>
   </div>
 </article>
-<article class="sx-card" data-aud="Everyone">
+<article class="sx-card" data-aud="Everyone Seniors">
   <a class="sx-card-img" href="/posts/holiday-shopping-scams/" tabindex="-1" aria-hidden="true"><img src="/assets/chapters/holiday-shopping-scams.webp" alt="" loading="lazy" width="640" height="320" /></a>
   <div class="sx-card-body">
     <p class="sx-for">For everyone</p>
@@ -73,7 +73,7 @@
     <p class="sx-meta"><time datetime="2026-11-29">Nov 29, 2026</time><span>10 min read</span></p>
   </div>
 </article>
-<article class="sx-card" data-aud="Everyone">
+<article class="sx-card" data-aud="Everyone Seniors Parents">
   <a class="sx-card-img" href="/posts/two-locks-on-the-front-door/" tabindex="-1" aria-hidden="true"><img src="/assets/chapters/two-locks-on-the-front-door.webp" alt="" loading="lazy" width="640" height="320" /></a>
   <div class="sx-card-body">
     <p class="sx-for">For everyone</p>
@@ -82,7 +82,7 @@
     <p class="sx-meta"><time datetime="2026-11-14">Nov 14, 2026</time><span>10 min read</span></p>
   </div>
 </article>
-<article class="sx-card" data-aud="Everyone">
+<article class="sx-card" data-aud="Everyone Seniors Parents Teens">
   <a class="sx-card-img" href="/posts/passwords-you-can-actually-live-with/" tabindex="-1" aria-hidden="true"><img src="/assets/chapters/passwords-you-can-actually-live-with.webp" alt="" loading="lazy" width="640" height="320" /></a>
   <div class="sx-card-body">
     <p class="sx-for">For everyone</p>
@@ -91,7 +91,7 @@
     <p class="sx-meta"><time datetime="2026-11-11">Nov 11, 2026</time><span>10 min read</span></p>
   </div>
 </article>
-<article class="sx-card" data-aud="Everyone">
+<article class="sx-card" data-aud="Everyone Seniors">
   <a class="sx-card-img" href="/posts/usps-couldnt-deliver-your-package-text/" tabindex="-1" aria-hidden="true"><img src="/assets/chapters/usps-couldnt-deliver-your-package-text.webp" alt="" loading="lazy" width="640" height="320" /></a>
   <div class="sx-card-body">
     <p class="sx-for">For everyone</p>
@@ -100,7 +100,7 @@
     <p class="sx-meta"><time datetime="2026-11-04">Nov 4, 2026</time><span>8 min read</span></p>
   </div>
 </article>
-<article class="sx-card" data-aud="Parents">
+<article class="sx-card" data-aud="Parents Teens">
   <a class="sx-card-img" href="/posts/the-teammate-who-isnt-twelve/" tabindex="-1" aria-hidden="true"><img src="/assets/chapters/the-teammate-who-isnt-twelve.webp" alt="" loading="lazy" width="640" height="320" /></a>
   <div class="sx-card-body">
     <p class="sx-for">For parents</p>
@@ -109,7 +109,7 @@
     <p class="sx-meta"><time datetime="2026-11-01">Nov 1, 2026</time><span>6 min read</span></p>
   </div>
 </article>
-<article class="sx-card" data-aud="Everyone">
+<article class="sx-card" data-aud="Everyone Seniors">
   <a class="sx-card-img" href="/posts/the-call-that-isnt-your-bank/" tabindex="-1" aria-hidden="true"><img src="/assets/chapters/the-call-that-isnt-your-bank.webp" alt="" loading="lazy" width="640" height="320" /></a>
   <div class="sx-card-body">
     <p class="sx-for">For everyone</p>
@@ -127,7 +127,7 @@
     <p class="sx-meta"><time datetime="2026-10-30">Oct 30, 2026</time><span>5 min read</span></p>
   </div>
 </article>
-<article class="sx-card" data-aud="Everyone">
+<article class="sx-card" data-aud="Everyone Seniors Parents">
   <a class="sx-card-img" href="/posts/ransomware-front-door/" tabindex="-1" aria-hidden="true"><img src="/assets/chapters/ransomware-front-door.webp" alt="" loading="lazy" width="640" height="320" /></a>
   <div class="sx-card-body">
     <p class="sx-for">For everyone</p>
@@ -136,7 +136,7 @@
     <p class="sx-meta"><time datetime="2026-10-28">Oct 28, 2026</time><span>5 min read</span></p>
   </div>
 </article>
-<article class="sx-card" data-aud="Everyone">
+<article class="sx-card" data-aud="Everyone Seniors">
   <a class="sx-card-img" href="/posts/kev-catalog-trails-attackers/" tabindex="-1" aria-hidden="true"><img src="/assets/chapters/kev-catalog-trails-attackers.webp" alt="" loading="lazy" width="640" height="320" /></a>
   <div class="sx-card-body">
     <p class="sx-for">For everyone</p>
@@ -193,7 +193,7 @@
 <script>
 (function(){var bs=document.querySelectorAll('.sx-filters button'),cs=document.querySelectorAll('#chap-grid .sx-card'),em=document.getElementById('chap-empty');
 bs.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f'),n=0;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-cs.forEach(function(c){var on=f==='all'||c.getAttribute('data-aud')===f;c.hidden=!on;if(on)n++});em.hidden=n>0;})});})();
+cs.forEach(function(c){var on=f==='all'||(' '+c.getAttribute('data-aud')+' ').indexOf(' '+f+' ')>=0;c.hidden=!on;if(on)n++});em.hidden=n>0;})});})();
 </script>
 <script src="/assets/subscribe-popup.js" defer></script>
 </body>

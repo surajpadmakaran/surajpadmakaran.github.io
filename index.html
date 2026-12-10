@@ -81,8 +81,8 @@
   </div>
   <div class="sx-wrap">
     <dl class="sx-proof">
-      <div><dt>Plain-English chapters</dt><dd>11</dd></div>
-      <div><dt>Practitioner field notes</dt><dd>4</dd></div>
+      <div><dt>Plain-English chapters</dt><dd data-count="cyber-n">11</dd></div>
+      <div><dt>Practitioner field notes</dt><dd data-count="notes-n">4</dd></div>
       <div><dt>Short explainer videos</dt><dd>28</dd></div>
       <div><dt>Certifications: CISA, CRISC, Security+</dt><dd>3</dd></div>
     </dl>
@@ -95,17 +95,17 @@
     <a class="sx-track" href="/chapters/">
       <h3>Cybersecurity, simply explained</h3>
       <p>The scams that call, text and message families, and the one habit that stops each one. Written for seniors, parents, teens and everyone else.</p>
-      <span class="sx-track-meta">11 chapters</span>
+      <span class="sx-track-meta" data-count="cyber">11 chapters</span>
     </a>
     <a class="sx-track sx-track-ai" href="/ai/">
       <h3>AI, simply explained</h3>
       <p>AI agents, AI safety and AI governance in plain words: what these systems do, where they go wrong, and how organisations keep them accountable.</p>
-      <span class="sx-track-meta">1 chapter</span>
+      <span class="sx-track-meta" data-count="ai">2 chapters</span>
     </a>
     <a class="sx-track" href="/field-notes/">
       <h3>Field notes</h3>
       <p>For practitioners: GRC engineering, security automation and audit readiness, from the working side of compliance.</p>
-      <span class="sx-track-meta">4 notes</span>
+      <span class="sx-track-meta" data-count="notes">4 notes</span>
     </a>
   </div>
 </section>
@@ -269,5 +269,20 @@
   </div>
 </footer>
 <script src="/assets/subscribe-popup.js" defer></script>
+<script>
+(function(){
+  function set(name,txt){document.querySelectorAll('[data-count="'+name+'"]').forEach(function(e){e.textContent=txt;});}
+  fetch('/chapters/').then(function(r){return r.text();}).then(function(t){
+    var auds=t.match(/data-aud="[^"]+"/g)||[], ai=0;
+    auds.forEach(function(a){ if(a.replace('data-aud="','').replace('"','').split(' ').indexOf('AI')>-1) ai++; });
+    var cyber=auds.length-ai;
+    if(auds.length>0){ set('cyber',cyber+' chapter'+(cyber===1?'':'s')); set('ai',ai+' chapter'+(ai===1?'':'s')); set('cyber-n',String(cyber)); }
+  }).catch(function(){});
+  fetch('/field-notes/').then(function(r){return r.text();}).then(function(t){
+    var n=(t.match(/class="card"/g)||[]).length;
+    if(n>0){ set('notes',n+' note'+(n===1?'':'s')); set('notes-n',String(n)); }
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>
