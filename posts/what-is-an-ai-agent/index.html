@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <title>AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands — Simply Explained by Suraj</title>
+    <meta name="description" content="The new AI tools do not just answer questions. They browse, book, buy and send — on your behalf, with your accounts. Here is what an agent is, how it can be tricked by the very pages it reads for you, and the kitchen-table rules for staying the one in charge." />
+    <link rel="canonical" href="https://surajpadmakaran.com/posts/what-is-an-ai-agent/" />
+    <meta property="og:title" content="AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands" />
+    <meta property="og:description" content="The new AI tools do not just answer questions. They browse, book, buy and send — on your behalf, with your accounts. Here is what an agent is, how it can be tricked by the very pages it reads for you, and the kitchen-table rules for staying the one in charge." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://surajpadmakaran.com/posts/what-is-an-ai-agent/" />
+    <meta property="og:image" content="https://surajpadmakaran.com/assets/chapters/what-is-an-ai-agent.webp" />
+    <meta property="og:image:alt" content="At his front door, a homeowner hands a small robot helper an errand list while keeping his house keys — glowing amber — firmly in his own hand." />
+    <meta name="twitter:image" content="https://surajpadmakaran.com/assets/chapters/what-is-an-ai-agent.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="google-site-verification" content="JHg39EN6Q0Z2ERFFWdsvcEfnmvK2qFJT32i0jcmgyHM" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f6f8fa; --surface: #ffffff; --surface-2: #eef2f6;
+        --ink: #14202c; --ink-2: #43566a; --ink-3: #71859a;
+        --line: #dde5ec; --accent: #b45309; --accent-bright: #d97706;
+        --accent-soft: #fdf0dd; --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) and (max-width: 0px) {
+        :root {
+          --bg: #0c141d; --surface: #121f2c; --surface-2: #182836;
+          --ink: #e9eff6; --ink-2: #a9bccf; --ink-3: #748ba3;
+          --line: #22364a; --accent: #f0a832; --accent-bright: #fbbf24;
+          --accent-soft: #2b2110;
+        }
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink);
+        font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+        font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      img { display: block; max-width: 100%; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+      .masthead { border-bottom: 1px solid var(--line); background: var(--surface); }
+      .mast-in { display: flex; align-items: center; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+      .mast-in .mark { width: 34px; height: 34px; border-radius: 8px; }
+      .mast-in .lockup { display: flex; align-items: center; gap: 12px; color: var(--ink); }
+      .mast-in .lockup:hover { text-decoration: none; }
+      .mast-in .site-name { font-family: "Newsreader", Georgia, serif; font-size: 21px; font-weight: 600; line-height: 1.15; }
+      .mast-in .site-sub { display: block; font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+      .mast-in .mast-sub { margin-left: auto; font-weight: 600; font-size: 15px; }
+      .article-hero { padding: 48px 0 0; max-width: 760px; }
+      .back-link { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; font-size: 15px; margin-bottom: 30px; }
+      .kicker { font-family: "IBM Plex Mono", monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+      .article-hero h1 { font-family: "Newsreader", Georgia, serif; font-size: clamp(34px, 5vw, 50px); line-height: 1.1; font-weight: 600; letter-spacing: -.015em; margin: 0 0 16px; }
+      .article-hero .standfirst { font-size: 20px; color: var(--ink-2); margin: 0 0 24px; line-height: 1.5; }
+      .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--ink-3); margin-bottom: 34px; }
+      .article-img { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); margin-bottom: 40px; max-width: 760px; }
+      .article-img img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; }
+      .prose { max-width: 760px; font-size: 18px; line-height: 1.75; color: var(--ink); padding-bottom: 8px; }
+      .prose p { margin: 0 0 22px; font-size: 20.5px; line-height: 1.8; }
+      .prose li { font-size: 20.5px; line-height: 1.75; }
+      .prose h2 { font-family: "Newsreader", Georgia, serif; font-size: 28px; font-weight: 600; letter-spacing: -.01em; margin: 40px 0 14px; line-height: 1.25; }
+      .prose ul { margin: 0 0 22px; padding-left: 22px; }
+      .prose ol { margin: 0 0 22px; padding-left: 22px; }
+      .prose li { margin-bottom: 9px; }
+      .prose strong { font-weight: 600; }
+      .prose code { font-family: "IBM Plex Mono", monospace; font-size: .86em; background: var(--surface-2); padding: 2px 6px; border-radius: 5px; }
+      .prose blockquote { border-left: 3px solid var(--accent-bright); margin: 0 0 22px; padding: 4px 0 4px 20px; color: var(--ink-2); }
+      .prose .signoff { color: var(--ink-2); font-size: 16px; border-top: 1px solid var(--line); padding-top: 20px; margin-top: 36px; }
+      .prose .guide-offer { background: var(--accent-soft); border: 1px solid var(--line); border-left: 3px solid var(--accent-bright); border-radius: 10px; padding: 18px 22px; color: var(--ink); margin-top: 30px; }
+      .prose .guide-offer a { color: var(--accent); font-weight: 600; }
+      .prose .disclaimer { font-size: 13.5px; color: var(--ink-3); margin-top: 18px; }
+      .prose .post-video { width: 100%; max-width: 340px; aspect-ratio: 9 / 16; object-fit: cover; display: block; margin: 22px auto 10px; border-radius: 12px; background: #16232f; }
+      .prose .video-note { text-align: center; color: var(--ink-3); font-size: 13.5px; margin: 0 0 8px; }
+      .prose .video-note p { font-size: 13.5px; }
+      .brand-block { display: flex; gap: 14px; align-items: flex-start; border-top: 1px solid var(--line); margin-top: 40px; padding-top: 24px; max-width: 760px; }
+      .brand-block .bb-mark { width: 42px; height: 42px; border-radius: 9px; object-fit: cover; display: block; flex: none; }
+      .brand-block .bb-name { font-family: "Newsreader", Georgia, serif; font-size: 22px; line-height: 1.2; color: var(--ink); }
+      .brand-block .bb-line { color: var(--ink-2); font-size: 15.5px; margin: 5px 0 9px; }
+      .brand-block a { color: var(--accent-bright); font-weight: 600; font-size: 15px; }
+      .more { border-top: 1px solid var(--line); margin-top: 44px; padding-top: 26px; max-width: 760px; }
+      .more h2 { font-family: "Newsreader", Georgia, serif; font-size: 24px; font-weight: 600; margin: 0 0 14px; }
+      .more ul { list-style: none; margin: 0 0 26px; padding: 0; }
+      .more li { margin-bottom: 10px; }
+      .more li span { color: var(--ink-3); font-size: 13.5px; font-family: "IBM Plex Mono", monospace; margin-left: 8px; }
+      .prevnext { display: flex; justify-content: space-between; gap: 18px; max-width: 760px; margin-bottom: 8px; }
+      .prevnext a { font-weight: 600; font-size: 15.5px; max-width: 48%; }
+      .prevnext a small { display: block; font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 4px; }
+      .prevnext a.nx { text-align: right; margin-left: auto; }
+      .view-counter { font-family: "IBM Plex Mono", monospace; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+      .mast-nav { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 0 0 13px; font-size: 14.5px; font-weight: 500; }
+      .mast-nav a { color: var(--ink-2); }
+      .mast-nav a:hover { color: var(--accent); text-decoration: none; }
+      .mast-nav a.active { color: var(--accent); }
+    </style>
+    <script data-goatcounter="https://surajpadmakaran.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/site.css" />
+<link rel="stylesheet" href="/assets/inner.css" />
+</head>
+  <body>
+<header class="sx-header" id="sx-header">
+  <div class="sx-header-in">
+    <a class="sx-brand" href="/"><img src="/assets/safegrade-logo-256.png" alt="" width="38" height="38" /><span><b>Suraj Padmakaran</b><small>Security, compliance and AI, simply explained</small></span></a>
+    <button class="sx-menu" type="button" aria-expanded="false" aria-controls="sx-nav" onclick="var h=document.getElementById('sx-header');var o=h.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu';">Menu</button>
+    <nav class="sx-nav" id="sx-nav" aria-label="Main"><a href="/chapters/">Chapters</a><a href="/ai/" aria-current="page">AI</a><a href="/field-notes/">Field notes</a><a href="/videos/">Videos</a><a href="/about/">About</a><a class="sx-sub" href="/#subscribe">Subscribe</a></nav>
+  </div>
+</header>
+    <header class="masthead">
+      <div class="wrap mast-in">
+        <a class="lockup" href="/">
+          <img class="mark" src="/assets/safegrade-logo-256.png" alt="SafeGrade logo" width="34" height="34" />
+          <span><span class="site-name">Simply Explained by Suraj</span>
+          <span class="site-sub">A SafeGrade project</span></span>
+        </a>
+        <a class="mast-sub" href="/#subscribe">Subscribe</a>
+      </div>
+      <div class="wrap"><nav class="mast-nav"><a href="/">Home</a><a href="/for-seniors/">For Seniors</a><a href="/for-parents/">For Parents</a><a href="/for-teens/">For Teens</a><a href="/for-everyone/">For Everyone</a><a href="/field-notes/">Field Notes</a><a href="/videos/">Videos</a><a href="/about/">About</a></nav></div>
+    </header>
+    <div class="wrap">
+      <div class="article-hero">
+        <a class="back-link" href="/ai/">&larr; AI, simply explained</a>
+        <div class="kicker">AI, Simply Explained</div>
+        <h1>AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</h1>
+        <p class="standfirst">The new AI tools do not just answer questions. They browse, book, buy and send — on your behalf, with your accounts. Here is what an agent is, how it can be tricked by the very pages it reads for you, and the kitchen-table rules for staying the one in charge.</p>
+        <div class="meta"><span>Dec 9, 2026</span><span>8 min read</span><span>AI agents</span><span>By Suraj Padmakaran</span><span class="view-counter" data-view-counter="/posts/what-is-an-ai-agent/" data-kind="views"></span></div>
+      </div>
+      <div class="article-img"><img src="/assets/chapters/what-is-an-ai-agent.webp" alt="At his front door, a homeowner hands a small robot helper an errand list while keeping his house keys — glowing amber — firmly in his own hand." /></div>
+      <article class="prose">
+<p>It usually starts with a sentence that sounds like magic.</p><p>“Find me a flight to Chicago next month, book the one that lands before dinner, and send the details to my sister.”</p><p>An ordinary chatbot — the kind this series began with — would answer with words: a list of flights, a draft of the email, over to you. The new kind comes back with one word: “Done.” The flight is booked. The email is sent. Nobody asked you about the middle steps, because doing the middle steps is the entire point.</p><p>That new kind is called an <strong>AI agent</strong>, and it is arriving in the tools you already use. It deserves a chapter of its own — not because it is frightening, but because it changes the safety picture in one specific way: until now, scams were aimed at <em>you</em>. This one can be aimed at your helper.</p><h2>A familiar word, a new tool</h2><p>“Agent” is an old word wearing new clothes. A travel agent books the trip for you. A real estate agent handles the sale. An agent is someone you trust to act on your behalf while you get on with your life.</p><p>An AI agent is a program given the same arrangement. You give it a goal in plain words. It works out the steps, and it has tools to carry them out: it can browse the web, read pages and reviews, open your calendar, draft and send email, fill in forms, and — if you connect a way to pay — complete a purchase. Where a chatbot hands you a list, an agent hands you a result.</p><p>None of this is a reason to refuse it. An agent that compares forty prices, holds the flight that fits, and drafts the message is a real convenience, especially for anyone who finds small screens and long forms tiring. The question is never “agent or no agent?” It is “agent with access to <em>what</em>?”</p><h2>When the answer becomes an action</h2><p>Here is the change that matters.</p><p>A chatbot's worst mistake is a wrong sentence. You read it, you spot it, nothing has happened. An agent's mistake is a thing <em>done</em>: the wrong flight booked, the email sent to the wrong person, the payment already gone. It also works at machine speed, and often while you are not watching. It does not pause to feel that something is off, the way you would. It follows the job through.</p><p>So an agent needs a different kind of trust from a chatbot — not trust in its answers, but trust in its actions, and in what it is allowed to reach while it takes them.</p><h2>The trick aimed at the agent</h2><p>To do its job, an agent reads. It reads the pages it visits, the reviews under a product, the messages in the inbox you asked it to tidy. And here is the weakness the experts keep returning to: everything it reads arrives as words, and the AI does not reliably keep two piles — “instructions from my owner” in one, “things I merely read” in the other.</p><p>Britain's National Cyber Security Centre (NCSC) puts it plainly: today's AI systems “simply do not enforce a security boundary between instructions and data.” Your instruction and a stranger's sentence sit in the same stream. Which means a scammer does not have to fool you any more. They can leave instructions where your agent will read them — tucked into a listing, a review, a web page, an email — written for the machine, not for you.</p><p>OpenAI, which makes ChatGPT, describes the same trick as phishing aimed at the AI: just as a scam email tries to fool a person, this tries to fool the model into doing something you never asked for. Their example is worth sitting with. You ask an agent to answer your overnight email. One of the messages is a trap: hidden inside it are instructions that send the agent looking through your mail for bank statements — and forwarding them to the attacker. You never saw the trap. You were never the target. Your helper was.</p><p>Security people call this <strong>prompt injection</strong>: orders smuggled into the words an AI reads. (“Prompt” is simply the name for the words you give an AI.) And the NCSC's honest verdict is that prompt injection “may never be totally mitigated” — there may never be a complete fix, the way there is for older kinds of attack. That sounds grim, but it points at the real defence. If the trick cannot be perfectly stopped, you make sure that even a tricked agent cannot reach anything that matters.</p><h2>The leash is the defence</h2><p>An agent can only use what you connected to it. That single fact is your protection, and the official guidance all points the same way.</p><p>The US Cybersecurity and Infrastructure Security Agency (CISA), together with partner agencies in Britain, Australia, Canada and New Zealand, published a guide to adopting these tools carefully in May 2026. Two of its headline recommendations translate directly to the kitchen table: avoid giving an agent broad or unrestricted access, especially to sensitive information — and begin with tasks that are low-risk and non-sensitive.</p><p>New York's Attorney General said the consumer version of the same thing in a holiday shopping alert in November 2026: before you let an AI tool help you buy, review exactly which accounts and personal information it can reach, and limit that access as much as you can. If the tool can make purchases, set clear spending limits and purchasing rules — and require human approval before purchases whenever that option exists.</p><p>Notice what none of this says. It does not say “do not use one.” It says: <em>you</em> decide the boundaries, in advance, while you are calm — not the tool, and not the moment.</p><h2>The kitchen-table rules</h2><p><strong>1. Never connect your main bank account.</strong> If an agent must be able to pay for things, give it a separate card with a low limit — never the account your bills and pension land in. What it cannot reach, it cannot lose.</p><p><strong>2. Never hand over your email password — and think hard before connecting your main email at all.</strong> Your inbox is the master key to your digital life: the “reset your password” links for nearly everything arrive there. An agent that can read and send as you, from that inbox, holds more power than most people realise.</p><p><strong>3. Keep approval switched on.</strong> Purchases, bookings and sent messages should stop and ask you first, every time. OpenAI's own safety guidance makes the same point from the other side: review carefully before you confirm an agent's actions, especially sending an email or completing a purchase. The pause is not an inconvenience. The pause is the product.</p><p><strong>4. Treat its summary as a claim, not a fact.</strong> An agent will report back confidently — and it can be confidently wrong, or confidently steered. OpenAI's own example is an agent tricked by a rigged listing into recommending the wrong apartment, against the very preferences it was given. Check the flight time, the total price and the recipient yourself before you rely on them.</p><p><strong>5. Start with errands, not valuables.</strong> First jobs: comparing prices, drafting messages for you to send, planning a trip you will book yourself. Let it earn trust on work where a mistake costs nothing. Paying, sending and deleting come later, if ever.</p><h2>Keep an eye on the receipts</h2><p>Once an agent is working for you, read what it says it did — and check your card and bank statements, as you would after any busy shopping week. New York's Attorney General gives the follow-up plainly: if you find a charge you did not authorise, report it to your card company as soon as possible. And if an agent ever does something that surprises you — an odd recommendation, a message you do not recognise — disconnect it first and ask questions second. You can always connect it again. You cannot unsend an email.</p><h2>Before you hand an agent anything</h2><p>Run this list before you connect an account or hand over a task:</p><ul><li>☐ Do I know exactly which accounts and personal details this tool can reach?</li><li>☐ Is my main bank account staying disconnected — and if it must pay, is it a separate card with a low limit?</li><li>☐ Is approval switched on, so it asks me before it buys, books or sends?</li><li>☐ Have I set a spending limit and clear purchasing rules?</li><li>☐ Is my main email account — and its password — staying out of it?</li><li>☐ Is this a low-stakes first job, while I learn how it behaves?</li><li>☐ Will I read its summary and check the details myself before relying on them?</li><li>☐ Do I know how to disconnect it if something looks wrong?</li></ul><p>AI agents are going to be ordinary — as ordinary as the travel agent once was. Used with boundaries, they hand hours back to people who have better things to do than compare forty prices on a small screen.</p><p>The boundary is the whole skill. An agent should work like a good neighbour with a key to the garden shed: welcome to the tools, never handed the run of the house.</p><p><strong>Hand it errands, never the keys.</strong></p><p class='signoff'>— S.P. · From <em>AI, Simply Explained</em> — a series from Simply Explained by Suraj.</p><p class='guide-offer'><strong>New here?</strong> This chapter is part of <em>AI, Simply Explained</em> — artificial intelligence in plain words, from how agents work to staying safe from AI-powered scams. <a href='https://surajpadmakaran.com/ai/#subscribe'>Subscribe for the next chapter</a> — a new one every week.</p><p class='disclaimer'>Just a guide, for learning only — not legal, money or medical advice, and we can’t accept liability if something goes wrong. The tool's own settings and terms come first; when in doubt, ask someone you trust before you connect an account.</p>
+      </article>
+      <div class="brand-block">
+        <img class="bb-mark" src="/assets/safegrade-logo-256.png" alt="SafeGrade logo" width="42" height="42" />
+        <div>
+          <div class="bb-name">Simply Explained by Suraj</div>
+          <div class="bb-line">A SafeGrade project · AI, explained simply · A new chapter every week</div>
+          <a href="https://buttondown.com/surajpadmakaran" target="_blank" rel="noopener">Subscribe for the next chapter &rarr;</a>
+        </div>
+      </div>
+      <nav class="more">
+        <h2>More from AI, Simply Explained</h2>
+        <ul>
+<li><a href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/">Is It Safe to Paste Work Documents Into ChatGPT? A Compliance Specialist's Checklist</a><span>Dec 1, 2026</span></li>
+<li><a href="/ai/">All chapters in this series</a><span>AI, simply explained</span></li>
+        </ul>
+        <p><a href="/">Back to the homepage &rarr;</a></p>
+      </nav>
+      <div style="height:70px"></div>
+    </div>
+    
+  <footer class="sx-footer">
+  <div class="sx-footer-in">
+    <div>
+      <h2>Suraj Padmakaran</h2>
+      <p>Security, compliance and AI explained in plain English by Suraj Padmakaran. A new chapter every week, sourced from FBI, FTC, CISA and NIST guidance. Free, no ads.</p>
+      <p>A SafeGrade project.</p>
+    </div>
+    <div>
+      <h3>Read</h3>
+      <ul><li><a href="/chapters/">All chapters</a></li><li><a href="/ai/">AI, simply explained</a></li><li><a href="/for-seniors/">For seniors</a></li><li><a href="/for-parents/">For parents</a></li><li><a href="/for-teens/">For teens</a></li><li><a href="/for-everyone/">For everyone</a></li></ul>
+    </div>
+    <div>
+      <h3>More</h3>
+      <ul><li><a href="/videos/">Videos</a></li><li><a href="/field-notes/">Field notes for practitioners</a></li><li><a href="/about/">About Suraj</a></li><li><a href="https://www.linkedin.com/in/surajpadmakaran" rel="noopener">LinkedIn</a></li><li><a href="/feed.xml">RSS feed</a></li></ul>
+    </div>
+    <p class="sx-legal">&copy; 2026 Suraj Padmakaran. All views are the author&rsquo;s own and do not represent any employer.</p>
+  </div>
+</footer>
+</body>
+</html>
