@@ -85,10 +85,10 @@
 <p>There is a ritual every compliance team knows: the audit is in three weeks, so someone spends two of them taking screenshots. Screenshots of settings, of logs, of consoles — hundreds of them, named things like <code>final_v2_REAL.png</code>, proving that a control existed at the moment the shutter clicked and at no verifiable moment before or since.</p><p>Auditors know it. We know it. The screenshot is the tribute we pay for not having built the pipeline.</p><h2>What 'evidence as a pipeline' means</h2><p>For most technical controls, the evidence an auditor wants already exists as data: a configuration state, a log, an API response, a ticket history. A pipeline simply collects it <strong>continuously, in the system's own format, with timestamps and provenance attached</strong> — and files it where the control says it should live.</p><ul><li><strong>Collect from the source.</strong> Pull the config, the policy state, the scan result — not a picture of it. Source data is re-checkable; a PNG is a claim.</li><li><strong>Timestamp and hash everything.</strong> An artifact that can prove when it was captured, and that it hasn't changed since, answers the auditor's second and third questions before they're asked.</li><li><strong>Map at collection time.</strong> Tag every artifact with its NIST 800-53 control — AC-2, CM-6, RA-5 — as it's gathered. Mapping evidence to controls in the eleventh hour is where good teams burn out.</li><li><strong>Fail loudly.</strong> When a collection job breaks, that should be an alert this week — not a discovery during fieldwork.</li></ul><h2>The quiet payoff</h2><p>The obvious win is audit week becoming boring. The bigger win is what continuous evidence does to the control environment itself: when collection is automatic, gaps surface in days instead of quarters. A control that drifts in March gets fixed in March, not confessed in November. You stop preparing for audits and start simply <em>being</em> ready — which, not coincidentally, is what FISMA and FedRAMP continuous monitoring were meant to be all along.</p><p class='signoff'>— S.P. · Start with your five most painful controls. The pipeline pattern generalizes faster than you'd expect.</p><p class='guide-offer'><strong>Free guides:</strong> the <em>Online Safety 101</em> guides are short, printable quick references for seniors, parents, teens and everyone — what to do in the moment a scam arrives, and who to call if it already happened. <a href='https://surajpadmakaran.com/#subscribe'>Subscribe and get a free guide</a> — pick the one your family needs.</p>
       </div>
 <div class="brand-block">
-        <img class="bb-mark" src="/assets/safegrade-logo-256.png" alt="SafeGrade logo" width="42" height="42" />
+        <img class="bb-mark" src="/assets/brand/simply-explained-icon-256.png" alt="Simply Explained logo" width="42" height="42" />
         <div>
           <div class="bb-name">Simply Explained by Suraj</div>
-          <div class="bb-line">A SafeGrade project · Cybersecurity, explained simply · A new chapter every week</div>
+          <div class="bb-line">Cybersecurity, explained simply · A new chapter every week</div>
           <a href="https://buttondown.com/surajpadmakaran" target="_blank" rel="noopener">Subscribe for the next chapter &rarr;</a>
         </div>
       </div>
@@ -139,7 +139,6 @@
     <div>
       <h2>Suraj Padmakaran</h2>
       <p>Security, compliance and AI explained in plain English by Suraj Padmakaran. A new chapter every week, sourced from FBI, FTC, CISA and NIST guidance. Free, no ads.</p>
-      <p>A SafeGrade project.</p>
     </div>
     <div>
       <h3>Read</h3>
