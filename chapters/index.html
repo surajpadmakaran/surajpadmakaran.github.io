@@ -24,6 +24,21 @@
     <meta property="og:image" content="https://surajpadmakaran.com/assets/suraj-photo-720.jpg" />
     <meta property="og:site_name" content="Simply Explained by Suraj" />
     <meta name="twitter:card" content="summary" />
+
+<style id="chapter-card-tiles">
+/* Chapter card tiles — Dec 15: clean tile treatment — image on top, text below on the tile surface, no dark overlay */
+.t-week,.t-small{display:flex!important;flex-direction:column;min-height:0!important;background:var(--tile);color:var(--ink)}
+.t-week img,.t-small img{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:3/2;object-fit:cover;object-position:50% 50%!important;flex:none}
+.t-week::after,.t-small::after{display:none!important}
+.t-week .txt,.t-small .txt{position:relative!important;inset:auto!important;padding:18px 20px 20px;color:var(--ink)}
+.t-week p{color:var(--muted)!important}
+.t-week .pill{background:rgba(23,32,48,.08);color:var(--ink);backdrop-filter:none;-webkit-backdrop-filter:none}
+.t-small .txt span{color:var(--muted);opacity:1}
+a.t-week:hover img{transform:none}
+/* Sizing rule: no dead blank inside cards — tiles size to their own content instead of stretching to the tallest item in the row; leftover space falls on the page background. Row-spanning tiles (the portrait) still fill their span. */
+.bento{align-items:start}
+.t.h2{align-self:stretch}
+</style>
 </head>
 <body class="sx-home">
 <header class="n-head">
@@ -32,7 +47,7 @@
 <main id="main" class="bento">
 <section class="t w2 t-pagehead" style="--i:0"><h1>All chapters</h1><p>Cybersecurity in plain English. Pick who you&rsquo;re reading for, or browse them all. A new chapter every week.</p></section>
 <div class="t w2 t-segwrap" style="--i:1"><div class="seg" role="group" aria-label="Show chapters for"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="seniors" aria-pressed="false">Seniors</button><button type="button" data-filter="parents" aria-pressed="false">Parents</button><button type="button" data-filter="teens" aria-pressed="false">Teens</button><button type="button" data-filter="everyone" aria-pressed="false">Everyone</button><button type="button" data-filter="ai" aria-pressed="false">AI</button></div><p class="seg-count" aria-live="polite">Showing all 14 chapters</p></div>
-<div id="chap-grid" style="display:contents"><a data-aud="Seniors Everyone" data-seg="seniors everyone" class="t w2 t-week" href="/posts/the-ad-at-the-top-isnt-the-company/" style="--i:2"><img src="/assets/img/laptop.webp" alt="" width="970" height="650" loading="lazy" /><div class="txt"><span class="pill">For seniors</span><h2>The Ad at the Top Isn't the Company</h2><p>The first result on the page is not always the answer to your search. Sometimes it is an advert someone paid to put there — and sometimes the someone is a criminal wearing a trusted company's face.</p><p><time datetime="2026-12-12">Dec 12, 2026</time><span>10 min read</span></p></div></a>
+<div id="chap-grid" style="display:contents"><a data-aud="Seniors Everyone" data-seg="seniors everyone" class="t w2 t-week" href="/posts/the-ad-at-the-top-isnt-the-company/" style="--i:2"><img src="/assets/chapters/the-ad-at-the-top-isnt-the-company.webp" alt="" width="970" height="650" loading="lazy" /><div class="txt"><span class="pill">For seniors</span><h2>The Ad at the Top Isn't the Company</h2><p>The first result on the page is not always the answer to your search. Sometimes it is an advert someone paid to put there — and sometimes the someone is a criminal wearing a trusted company's face.</p><p><time datetime="2026-12-12">Dec 12, 2026</time><span>10 min read</span></p></div></a>
 <article data-aud="AI" data-seg="ai" class="t w2 t-card" style="--i:3"><span class="aud">AI, simply explained</span><h3><a href="/posts/what-is-an-ai-agent/">AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</a></h3><p>The new AI tools do not just answer — they browse, book, buy and send on your behalf. Here is what an AI agent is, how it can be tricked by the pages it reads for you, and the rules for staying the one in charge.</p><div class="meta"><time datetime="2026-12-09">Dec 9, 2026</time><span>8 min read</span></div></article>
 <article data-aud="Everyone Seniors" data-seg="everyone seniors" class="t w2 t-card" style="--i:4"><span class="aud">For everyone</span><h3><a href="/posts/holiday-shopping-scams/">Holiday Shopping Scams: 5 Traps to Watch for Before You Pay</a></h3><p>December turns honest people into hurried shoppers — and hurried shoppers are exactly who the fake shop, the miracle price and the tearful charity appeal were built for. Five traps, and the calm habits that close every one of them.</p><div class="meta"><time datetime="2026-12-05">Dec 5, 2026</time><span>11 min read</span></div></article>
 <article data-aud="AI" data-seg="ai" class="t w2 t-card" style="--i:5"><span class="aud">AI, simply explained</span><h3><a href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/">Is It Safe to Paste Work Documents Into ChatGPT? A Compliance Specialist's Checklist</a></h3><p>On a personal ChatGPT account, what you paste can be stored, reviewed, and used to train the model. Here is what actually happens to your words, what must never be pasted, and a short checklist to run before you press enter.</p><div class="meta"><time datetime="2026-12-01">Dec 1, 2026</time><span>9 min read</span></div></article>

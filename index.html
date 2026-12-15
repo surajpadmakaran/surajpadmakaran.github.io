@@ -57,6 +57,34 @@
     </script>
 <meta name="google-site-verification" content="JHg39EN6Q0Z2ERFFWdsvcEfnmvK2qFJT32i0jcmgyHM" />
 <meta name="msvalidate.01" content="62BFBD60B8FF1F92F0954568C960CB3A" />
+
+<style id="chapter-card-tiles">
+/* Chapter card tiles — Dec 15: clean tile treatment — image on top, text below on the tile surface, no dark overlay */
+.t-week,.t-small{display:flex!important;flex-direction:column;min-height:0!important;background:var(--tile);color:var(--ink)}
+.t-week img,.t-small img{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:3/2;object-fit:cover;object-position:50% 50%!important;flex:none}
+.t-week::after,.t-small::after{display:none!important}
+.t-week .txt,.t-small .txt{position:relative!important;inset:auto!important;padding:18px 20px 20px;color:var(--ink)}
+.t-week p{color:var(--muted)!important}
+.t-week .pill{background:rgba(23,32,48,.08);color:var(--ink);backdrop-filter:none;-webkit-backdrop-filter:none}
+.t-small .txt span{color:var(--muted);opacity:1}
+a.t-week:hover img{transform:none}
+/* Fill rule: every tile fills its grid cell. Items stretch to
+   their cell (the grid default); inside a chapter card the picture is a flex
+   child that grows to absorb any spare height, cropped gently by
+   object-fit:cover with the subject centred, so no blank space can sit
+   inside a card or under a title. On desktop the alert box spans the two
+   rows of the 2x2 chapter-card block beside it, and its list spreads to
+   fill it. */
+.bento{align-items:stretch}
+.t-week img,.t-small img{flex:1 1 auto;min-height:0}
+@media (min-width:760px){
+  .t-alert{grid-row:span 2;display:flex;flex-direction:column}
+  .t-alert ul{flex:1;display:flex;flex-direction:column;justify-content:space-evenly}
+  .t-ai{display:flex;flex-direction:column}
+  .t-ai ol{flex:1;grid-auto-rows:1fr}
+  .t-why{display:flex;flex-direction:column;justify-content:center}
+}
+</style>
 </head>
 <body class="sx-home">
 <a class="sx-skip" href="#main">Skip to content</a>
@@ -83,7 +111,7 @@
 <a class="bk-btn" href="#subscribe">Get early-reader updates</a>
 </div>
 </section>
-<a class="t w2 t-week" href="/posts/the-ad-at-the-top-isnt-the-company/" style="--i:5"><img src="/assets/img/laptop.webp" alt="" width="970" height="650" /><div class="txt"><span class="pill">This week&rsquo;s chapter, for seniors</span><h2>The Ad at the Top Isn't the Company</h2><p>The first result on the page is not always the answer to your search. Sometimes it is an advert someone paid to put there — and sometimes the someone is a criminal wearing a trusted company's face.</p><p><time datetime="2026-12-12">Dec 12, 2026</time><span>10 min read</span></p></div></a>
+<a class="t w2 t-week" href="/posts/the-ad-at-the-top-isnt-the-company/" style="--i:5"><img src="/assets/chapters/the-ad-at-the-top-isnt-the-company.webp" alt="" width="970" height="650" /><div class="txt"><span class="pill">This week&rsquo;s chapter, for seniors</span><h2>The Ad at the Top Isn't the Company</h2><p>The first result on the page is not always the answer to your search. Sometimes it is an advert someone paid to put there — and sometimes the someone is a criminal wearing a trusted company's face.</p><p><time datetime="2026-12-12">Dec 12, 2026</time><span>10 min read</span></p></div></a>
 <section class="t w2 t-alert" style="--i:6">
 <h2>On the line this week</h2>
 <ul><li><b>Bank impersonation calls</b><a href="/posts/the-call-that-isnt-your-bank/">Read: The Call That Isn&#x27;t Your Bank</a></li>
@@ -94,8 +122,10 @@
 <li><b>Reused passwords &amp; account takeover</b><a href="/posts/passwords-you-can-actually-live-with/">Read: Passwords You Can Actually Live With</a></li></ul>
 <p class="watch-foot">Scams in current FTC, FBI and NCMEC public alerts, each with the chapter that beats it.</p>
 </section>
-<a class="t t-small" href="/posts/the-first-hour-after-a-scam-call/" style="--i:0"><img class="pc" src="/assets/img/phone-call.webp" alt="" width="970" height="650" loading="lazy" /><div class="txt"><span>For seniors</span><b>Just Had a Scam Call? What to Do in the First Hour</b></div></a>
-<a class="t t-small" href="/posts/your-grandchilds-first-account/" style="--i:0"><img src="/assets/img/child-tablet.webp" alt="" width="970" height="502" loading="lazy" /><div class="txt"><span>For parents</span><b>How to Set Up a Child’s First Phone, Tablet or Game Account Safely</b></div></a>
+<a class="t t-small" href="/posts/the-first-hour-after-a-scam-call/" style="--i:0"><img class="pc" src="/assets/chapters/the-first-hour-after-a-scam-call.webp" alt="" width="970" height="650" loading="lazy" /><div class="txt"><span>For seniors</span><b>Just Had a Scam Call? What to Do in the First Hour</b></div></a>
+<a class="t t-small" href="/posts/your-grandchilds-first-account/" style="--i:0"><img src="/assets/chapters/your-grandchilds-first-account.webp" alt="" width="970" height="502" loading="lazy" /><div class="txt"><span>For parents</span><b>How to Set Up a Child’s First Phone, Tablet or Game Account Safely</b></div></a>
+<a class="t t-small" href="/posts/two-locks-on-the-front-door/" style="--i:0"><img src="/assets/chapters/two-locks-on-the-front-door.webp" alt="" width="895" height="1118" loading="lazy" /><div class="txt"><span>For everyone</span><b>Two Locks on the Front Door</b></div></a>
+<a class="t t-small" href="/posts/what-is-an-ai-agent/" style="--i:0"><img src="/assets/chapters/what-is-an-ai-agent.webp" alt="" width="1568" height="694" loading="lazy" /><div class="txt"><span>AI, simply explained</span><b>AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</b></div></a>
 <section class="t w2 t-letter" id="subscribe" aria-labelledby="sub-h" style="--i:9">
 <h2 id="sub-h">The Saturday Letter</h2>
 <p>One chapter every week, on cybersecurity or AI, in plain English, sent on Saturdays. Plus a short alert when a scam starts spreading. Your first letter includes a free Online Safety 101 guide.</p>
@@ -117,8 +147,6 @@
 </form>
 <p class="sx-small">Free. No ads. Unsubscribe in one click.</p>
 </section>
-<a class="t t-small" href="/posts/two-locks-on-the-front-door/" style="--i:0"><img src="/assets/img/hands-phone.webp" alt="" width="895" height="1118" loading="lazy" /><div class="txt"><span>For everyone</span><b>Two Locks on the Front Door</b></div></a>
-<a class="t t-small" href="/posts/what-is-an-ai-agent/" style="--i:0"><img src="/assets/img/skyline.webp" alt="" width="1568" height="694" loading="lazy" /><div class="txt"><span>AI, simply explained</span><b>AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</b></div></a>
 <section class="t w2 t-ai" style="--i:12">
 <h2 class="sm">How I use AI responsibly here</h2>
 <p class="pipe-intro">I run this publication the way I&rsquo;d want any organisation to run AI: a small team of AI agents does the legwork, under written rules, and a person stays accountable for every word. Every chapter is fact-checked against its sources and edited by me.</p>

@@ -24,6 +24,21 @@
     <meta property="og:image" content="https://surajpadmakaran.com/assets/suraj-photo-720.jpg" />
     <meta property="og:site_name" content="Simply Explained by Suraj" />
     <meta name="twitter:card" content="summary" />
+
+<style id="chapter-card-tiles">
+/* Chapter card tiles — Dec 15: clean tile treatment — image on top, text below on the tile surface, no dark overlay */
+.t-week,.t-small{display:flex!important;flex-direction:column;min-height:0!important;background:var(--tile);color:var(--ink)}
+.t-week img,.t-small img{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:3/2;object-fit:cover;object-position:50% 50%!important;flex:none}
+.t-week::after,.t-small::after{display:none!important}
+.t-week .txt,.t-small .txt{position:relative!important;inset:auto!important;padding:18px 20px 20px;color:var(--ink)}
+.t-week p{color:var(--muted)!important}
+.t-week .pill{background:rgba(23,32,48,.08);color:var(--ink);backdrop-filter:none;-webkit-backdrop-filter:none}
+.t-small .txt span{color:var(--muted);opacity:1}
+a.t-week:hover img{transform:none}
+/* Sizing rule: no dead blank inside cards — tiles size to their own content instead of stretching to the tallest item in the row; leftover space falls on the page background. Row-spanning tiles (the portrait) still fill their span. */
+.bento{align-items:start}
+.t.h2{align-self:stretch}
+</style>
 </head>
 <body class="sx-home">
 <header class="n-head">
@@ -34,7 +49,7 @@
 <section class="t t-topic"><h2>AI agents</h2><p>What they are, what they can do on their own, and the controls that keep them in bounds.</p></section>
 <section class="t t-topic t-topic2"><h2>AI and your safety</h2><p>Voice clones, deepfakes and AI-written scams, and the habits that still beat them.</p></section>
 <section class="t w2 t-topic t-topic3"><h2>AI governance</h2><p>Frameworks like the NIST AI RMF and the EU AI Act, translated for the people who have to apply them.</p></section>
-<a class="t w2 t-week" href="/posts/what-is-an-ai-agent/"><img src="/assets/img/skyline.webp" alt="" width="1568" height="694" loading="lazy" /><div class="txt"><span class="pill">First chapter</span><h2>AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</h2><p>What an AI agent is, how it can be tricked by the very pages it reads for you, and the kitchen-table rules for staying the one in charge.</p></div></a>
+<a class="t w2 t-week" href="/posts/what-is-an-ai-agent/"><img src="/assets/chapters/what-is-an-ai-agent.webp" alt="" width="1568" height="694" loading="lazy" /><div class="txt"><span class="pill">First chapter</span><h2>AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</h2><p>What an AI agent is, how it can be tricked by the very pages it reads for you, and the kitchen-table rules for staying the one in charge.</p></div></a>
 <article class="t w2 t-card"><span class="aud">AI, simply explained</span><h3><a href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/">Is it safe to paste work documents into ChatGPT?</a></h3><p>A compliance specialist&rsquo;s checklist for using AI tools at work without leaking what you shouldn&rsquo;t.</p></article>
 <article class="t w2 t-card t-soon"><span class="aud">Coming soon</span><h3>The NIST AI Risk Management Framework in plain English</h3><p>The framework most US organisations will be asked about, translated for GRC people moving into AI governance.</p></article>
 <section class="t w2 t-ai"><h2 class="sm">How this series is made</h2><p class="pipe-intro">Practising what it covers: AI agents do the research and drafting under written rules, and I approve every chapter before it is published.</p><ol><li><b>Research</b><span>AI agents gather guidance from FBI, FTC, CISA, NIST and other primary sources.</span></li>
