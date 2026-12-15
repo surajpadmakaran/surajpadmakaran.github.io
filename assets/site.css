@@ -21,14 +21,20 @@ h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spa
 /* ---------- header ---------- */
 .n-head{position:sticky;top:0;z-index:20;padding:10px 12px 0}
 .n-head .bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:rgba(255,255,255,.72);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(255,255,255,.8);border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 1px 2px rgba(20,22,27,.06);max-width:1180px;margin:0 auto}
-.n-word{font:400 22px/1 'Instrument Serif',Georgia,serif;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
+.n-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-height:44px;border-radius:12px}
+.n-mark{display:block;flex:none;width:38px;height:38px}
+.n-name{display:flex;flex-direction:column;align-items:flex-start}
+.n-wm{display:block;width:auto;height:26px}
+.n-by{font:400 22px/1 'Allura','Instrument Serif',cursive;color:#2B3A8C;margin:-3px 2px 0 0;align-self:flex-end;white-space:nowrap}
+@media (max-width:374px){.n-brand{gap:8px}.n-mark{width:34px;height:34px}.n-wm{height:22px}.n-by{font-size:20px}}
+@media (min-width:960px){.n-mark{width:44px;height:44px}.n-wm{height:30px}.n-by{font-size:24px}}
 .nav{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
 .nav::-webkit-scrollbar{display:none}
 .nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .n-head .nav{order:3;flex-basis:100%;gap:18px;font-size:15px;color:var(--muted);padding:0 0 4px}
 .n-head .nav a[aria-current]{color:var(--ink);font-weight:600}
 .n-sub{margin-left:auto;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;font-size:14px;padding:9px 14px;border-radius:12px;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
-@media (min-width:760px){.n-head .nav{order:0;flex-basis:auto;flex:1;padding:0}.n-sub{margin-left:0}}
+@media (min-width:960px){.n-head .nav{order:0;flex-basis:auto;flex:1;padding:0}.n-sub{margin-left:0}}
 
 /* ---------- bento grid + tiles ---------- */
 .bento{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:12px 12px 0;max-width:1180px;margin:0 auto}
