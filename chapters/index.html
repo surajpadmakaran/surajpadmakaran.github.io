@@ -63,12 +63,13 @@ a.t-week:hover img{transform:none}
 <article data-aud="Everyone Seniors" data-seg="everyone seniors" class="t w2 t-card" style="--i:15"><span class="aud">For everyone</span><h3><a href="/posts/kev-catalog-trails-attackers/">The Warning List Arrives Late. Don&#x27;t Wait for It.</a></h3><p>The US government keeps a list of software flaws that criminals are confirmed to be using. In October, attackers moved on one flaw within two hours — and the official list caught up eight days later. That gap is not just a problem for IT departments. It lives in every phone and laptop at home.</p><div class="meta"><time datetime="2026-10-21">Oct 21, 2026</time><span>5 min read</span></div></article></div>
 <p class="sx-empty" id="chap-empty" hidden>No chapters for this reader yet. Try All.</p>
 <section class="t w2 t-note" style="--i:3"><p>Free guide when you subscribe: <a href="/for-seniors/">Seniors</a>, <a href="/for-parents/">Parents</a>, <a href="/for-teens/">Teens</a>, <a href="/for-everyone/">Everyone</a>.</p></section>
-<section class="t w2 t-letter" id="subscribe" aria-labelledby="sub-h"><h2 id="sub-h">The Saturday Letter</h2><p>One chapter every week, on cybersecurity or AI, in plain English, sent on Saturdays. Plus a short alert when a scam starts spreading. Your first letter includes a free Online Safety 101 guide.</p><form action="https://buttondown.com/api/emails/embed-subscribe/surajpadmakaran" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/surajpadmakaran', 'popupwindow')" class="embeddable-buttondown-form">
-<input type="hidden" name="embed" value="1" />
+<section class="t w2 t-letter" id="subscribe" aria-labelledby="sub-h"><h2 id="sub-h">The Saturday Letter</h2><p>One chapter every week, on cybersecurity or AI, in plain English, sent on Saturdays. Plus a short alert when a scam starts spreading. Your first letter includes a free Online Safety 101 guide.</p><form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="embeddable-subscribe-form ml-subscribe-form">
+<input type="hidden" name="ml-submit" value="1" />
+<input type="hidden" name="anticsrf" value="true" />
 <label for="bd-email">Enter your email</label>
-<input type="email" name="email" id="bd-email" required />
+<input type="email" name="fields[email]" id="bd-email" required />
 <label for="bd-guide">Pick your free guide</label>
-<select name="metadata__guide_choice" id="bd-guide" required>
+<select name="fields[guide]" id="bd-guide" required>
 <option value="" disabled selected>Choose your free guide…</option>
 <option value="Senior Online Safety 101">Senior Online Safety 101</option>
 <option value="Parent Online Safety 101">Parent Online Safety 101</option>
@@ -76,9 +77,11 @@ a.t-week:hover img{transform:none}
 <option value="Online Safety 101">Online Safety 101</option>
 </select>
 <input type="submit" value="Subscribe" />
-<p><a href="https://buttondown.com/refer/surajpadmakaran" target="_blank" rel="noopener">Powered by Buttondown.</a></p>
-<p class="bd-fallback">Form misbehaving? <a href="https://buttondown.com/surajpadmakaran" target="_blank" rel="noopener">Subscribe on the Buttondown page instead</a></p>
-</form><p class="sx-small">Free. No ads. Unsubscribe in one click.</p></section>
+<p class="bd-fallback">Form misbehaving? <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">Subscribe on the signup page instead</a></p>
+</form>
+<script>
+document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var btn=f.querySelector('input[type=submit]');btn.disabled=true;btn.value='Sending…';fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.innerHTML='<p class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way — please check your inbox.</p>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.value='Subscribe';var n=document.createElement('p');n.className='bd-fallback';n.textContent='That did not go through — please try again, or use the signup page link below.';f.appendChild(n);});});});
+</script><p class="sx-small">Free. No ads. Unsubscribe in one click.</p></section>
 </main>
 <footer class="sx-footer">
   <div class="sx-footer-in">

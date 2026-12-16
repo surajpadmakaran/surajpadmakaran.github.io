@@ -1,4 +1,5 @@
 /* Simply Explained — subscribe popup (added Dec 10, 2026 at Suraj's direction).
+   Form endpoint moved to MailerLite Dec 16, 2026 (same swap as the page forms).
    Restyled to the Bento design and given a keener trigger Dec 13, 2026 (Suraj's direction);
    storage key bumped to v2 so the new popup gets one fresh showing per browser.
    Exit-intent on desktop; time/scroll fallback on touch devices.
@@ -41,12 +42,13 @@
   + '<svg class="sxp-ico" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="10" y="8" width="44" height="48" rx="5" fill="#0d5c56"/><rect x="17" y="15" width="30" height="4.5" rx="2.25" fill="#d4ece8"/><rect x="17" y="24" width="30" height="4.5" rx="2.25" fill="#d4ece8" opacity=".65"/><rect x="17" y="33" width="20" height="4.5" rx="2.25" fill="#d4ece8" opacity=".4"/><path d="M32 56v-9" stroke="#d4ece8" stroke-width="4" stroke-linecap="round"/></svg>'
   + '<h2 class="sxp-h" id="sxp-h">A little something before you go</h2>'
   + '<p class="sxp-sub">Join <b>The Saturday Letter</b> and pick a free <b>Online Safety 101</b> guide &mdash; for seniors, parents, teens, or everyone.</p>'
-  + '<form class="sxp-form embeddable-buttondown-form" action="https://buttondown.com/api/emails/embed-subscribe/surajpadmakaran" method="post" target="popupwindow" onsubmit="window.open(\'https://buttondown.com/surajpadmakaran\',\'popupwindow\')">'
-  + '<input type="hidden" name="embed" value="1" />'
+  + '<form class="sxp-form embeddable-subscribe-form ml-subscribe-form" action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post">'
+  + '<input type="hidden" name="ml-submit" value="1" />'
+  + '<input type="hidden" name="anticsrf" value="true" />'
   + '<label for="sxp-email">Enter your email</label>'
-  + '<input type="email" name="email" id="sxp-email" required />'
+  + '<input type="email" name="fields[email]" id="sxp-email" required />'
   + '<label for="sxp-guide">Pick your free guide</label>'
-  + '<select name="metadata__guide_choice" id="sxp-guide" required>'
+  + '<select name="fields[guide]" id="sxp-guide" required>'
   + '<option value="" disabled selected>Choose your free guide&hellip;</option>'
   + '<option value="Senior Online Safety 101">Senior Online Safety 101</option>'
   + '<option value="Parent Online Safety 101">Parent Online Safety 101</option>'
@@ -77,7 +79,26 @@
     card.querySelector(".sxp-no").addEventListener("click", close);
     back.addEventListener("click", close);
     document.addEventListener("keydown", onKey);
-    card.querySelector("form").addEventListener("submit", function () { setTimeout(close, 600); });
+    card.querySelector("form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var form = e.target, btn = form.querySelector('button[type="submit"]');
+      var label = btn.textContent;
+      btn.disabled = true; btn.textContent = "Sending\u2026";
+      fetch(form.action, { method: "POST", body: new FormData(form) })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (j && j.success) {
+            form.innerHTML = '<p class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way \u2014 please check your inbox.</p>';
+            setTimeout(close, 2500);
+          } else { throw new Error("rejected"); }
+        })
+        .catch(function () {
+          btn.disabled = false; btn.textContent = label;
+          var n = document.createElement("p"); n.className = "sxp-fine";
+          n.textContent = "That did not go through \u2014 please try again.";
+          form.appendChild(n);
+        });
+    });
   }
 
   if (test) { show(); return; }

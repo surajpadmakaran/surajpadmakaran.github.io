@@ -89,7 +89,7 @@
         <div>
           <div class="bb-name">Simply Explained by Suraj</div>
           <div class="bb-line">Cybersecurity, explained simply · A new chapter every week</div>
-          <a href="https://buttondown.com/surajpadmakaran" target="_blank" rel="noopener">Subscribe for the next chapter &rarr;</a>
+          <a href="/#subscribe">Subscribe for the next chapter &rarr;</a>
         </div>
       </div>
 </article></div>
@@ -98,12 +98,13 @@
 <section class="c-letter" aria-labelledby="c-letter-h">
 <h2 id="c-letter-h">Get next Saturday’s chapter</h2>
 <p>One chapter a week, in plain English, plus a free Online Safety 101 guide.</p>
-<form action="https://buttondown.com/api/emails/embed-subscribe/surajpadmakaran" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/surajpadmakaran', 'popupwindow')" class="embeddable-buttondown-form">
-<input type="hidden" name="embed" value="1" />
+<form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="embeddable-subscribe-form ml-subscribe-form">
+<input type="hidden" name="ml-submit" value="1" />
+<input type="hidden" name="anticsrf" value="true" />
 <label for="bd-email">Enter your email</label>
-<input type="email" name="email" id="bd-email" required />
+<input type="email" name="fields[email]" id="bd-email" required />
 <label for="bd-guide">Pick your free guide</label>
-<select name="metadata__guide_choice" id="bd-guide" required>
+<select name="fields[guide]" id="bd-guide" required>
 <option value="" disabled selected>Choose your free guide…</option>
 <option value="Senior Online Safety 101">Senior Online Safety 101</option>
 <option value="Parent Online Safety 101">Parent Online Safety 101</option>
@@ -111,9 +112,11 @@
 <option value="Online Safety 101">Online Safety 101</option>
 </select>
 <input type="submit" value="Subscribe" />
-<p><a href="https://buttondown.com/refer/surajpadmakaran" target="_blank" rel="noopener">Powered by Buttondown.</a></p>
-<p class="bd-fallback">Form misbehaving? <a href="https://buttondown.com/surajpadmakaran" target="_blank" rel="noopener">Subscribe on the Buttondown page instead</a></p>
+<p class="bd-fallback">Form misbehaving? <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">Subscribe on the signup page instead</a></p>
 </form>
+<script>
+document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var btn=f.querySelector('input[type=submit]');btn.disabled=true;btn.value='Sending…';fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.innerHTML='<p class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way — please check your inbox.</p>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.value='Subscribe';var n=document.createElement('p');n.className='bd-fallback';n.textContent='That did not go through — please try again, or use the signup page link below.';f.appendChild(n);});});});
+</script>
 </section>
 <nav class="c-next" aria-label="More chapters"><a href="/posts/script-before-you-buy/"><small>Newer post</small>Learn to Script Before You Learn to Buy Tools</a></nav>
 <div class="c-more"><h2>More chapters</h2>
