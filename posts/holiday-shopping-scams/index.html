@@ -82,6 +82,7 @@
 <h1>Holiday Shopping Scams: 5 Traps to Watch for Before You Pay</h1>
 <p class="c-dek">December turns honest people into hurried shoppers — and hurried shoppers are exactly who the fake shop, the miracle price and the tearful charity appeal were built for. Five traps, and the calm habits that close every one of them.</p>
 <div class="c-by"><img src="/assets/img/portrait.webp" alt="" width="44" height="44" /><div><b>Suraj Padmakaran</b><div class="meta"><span>Dec 5, 2026</span><span>11 min read</span><span>Shopping safely</span><span class="view-counter" data-view-counter="/posts/holiday-shopping-scams/" data-kind="views"></span></div></div></div>
+<a class="se-guide-strip" href="#subscribe">Free guide: Online Safety 101 <span aria-hidden="true">↓</span></a>
 
 <div class="prose">
 <p>It is a Tuesday evening in late November, and the list is not getting shorter.</p>
@@ -140,29 +141,29 @@
 </article></div>
 <div class="c-end">
 <a class="c-book" href="/#subscribe"><span class="bk-mini" aria-hidden="true"></span><span><b>My first book: a memoir about burnout and asking for help.</b> Coming 2027. Get early-reader updates.</span></a>
-<section class="c-letter" aria-labelledby="c-letter-h">
-<h2 id="c-letter-h">Get next Saturday’s chapter</h2>
-<p>One chapter a week, in plain English, plus a free Online Safety 101 guide.</p>
-<form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="embeddable-subscribe-form ml-subscribe-form">
-<input type="hidden" name="ml-submit" value="1" />
-<input type="hidden" name="anticsrf" value="true" />
-<label for="bd-email">Enter your email</label>
-<input type="email" name="fields[email]" id="bd-email" required />
-<label for="bd-guide">Pick your free guide</label>
-<select name="fields[guide]" id="bd-guide" required>
-<option value="" disabled selected>Choose your free guide…</option>
-<option value="Senior Online Safety 101">Senior Online Safety 101</option>
-<option value="Parent Online Safety 101">Parent Online Safety 101</option>
-<option value="Teen Online Safety 101">Teen Online Safety 101</option>
-<option value="Online Safety 101">Online Safety 101</option>
-</select>
-<input type="submit" value="Subscribe" />
-<p class="bd-fallback">Form misbehaving? <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">Subscribe on the signup page instead</a></p>
-</form>
-<script>
-document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var btn=f.querySelector('input[type=submit]');btn.disabled=true;btn.value='Sending…';fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.innerHTML='<p class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way — please check your inbox.</p>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.value='Subscribe';var n=document.createElement('p');n.className='bd-fallback';n.textContent='That did not go through — please try again, or use the signup page link below.';f.appendChild(n);});});});
-</script>
+<section class="se-form" id="subscribe" aria-labelledby="sf-h">
+  <h2 class="se-form__title" id="sf-h">Get the free Online Safety 101 guide</h2>
+  <p class="se-form__lede">Pick who it’s for and I’ll email it now. Then one plain-English chapter every Saturday.</p>
+  <form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="ml-subscribe-form" novalidate>
+    <input type="hidden" name="ml-submit" value="1" /><input type="hidden" name="anticsrf" value="true" />
+    <div class="se-field">
+      <label class="se-label" for="sf-email">Your email</label>
+      <input class="se-input" id="sf-email" type="email" name="fields[email]" autocomplete="email" placeholder="name@example.com" required />
+    </div>
+    <fieldset class="se-guides">
+      <legend>Pick your free guide</legend>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Senior Online Safety 101" required /> Seniors</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Parent Online Safety 101" /> Parents</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Teen Online Safety 101" /> Teens</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Online Safety 101" checked /> Online Safety 101</label>
+    </fieldset>
+    <button class="se-btn se-btn--primary se-btn--block" type="submit">Send me my free guide</button>
+    <p class="se-help">Free. No ads. Unsubscribe in one click.</p>
+  </form>
 </section>
+<script>
+document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var email=f.querySelector('input[name="fields[email]"]');var btn=f.querySelector('button[type="submit"]');f.querySelectorAll('.se-error').forEach(function(n){n.remove();});email.classList.remove('is-error');email.removeAttribute('aria-invalid');email.removeAttribute('aria-describedby');var ok=true;if(!email.value||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){email.classList.add('is-error');email.setAttribute('aria-invalid','true');email.setAttribute('aria-describedby','sf-email-err');var p=document.createElement('p');p.className='se-error';p.id='sf-email-err';p.innerHTML='<strong>!</strong> That email doesn\'t look complete. Check for something like name@example.com';email.parentNode.appendChild(p);ok=false;}if(!f.querySelector('input[name="fields[guide]"]:checked')){var fs=f.querySelector('.se-guides');var p2=document.createElement('p');p2.className='se-error';p2.innerHTML='<strong>!</strong> Pick which guide you\'d like.';fs.appendChild(p2);ok=false;}if(!ok)return;btn.disabled=true;btn.textContent='Sending\u2026';f.setAttribute('aria-busy','true');fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.outerHTML='<div class="se-success" role="status"><h3>Check your inbox</h3><p>Your guide is on its way. If it isn\'t there in 5 minutes, look in Spam or Promotions.</p></div>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.textContent='Send me my free guide';f.removeAttribute('aria-busy');var n=document.createElement('p');n.className='se-error';n.innerHTML='That didn\'t go through. Please try again, or use the <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">signup page</a> instead.';f.appendChild(n);});});});
+</script>
 <nav class="c-next" aria-label="More chapters"><a class="nx" href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/"><small>Older post</small>Is It Safe to Paste Work Documents Into ChatGPT? A Compliance Specialist's Checklist</a></nav>
 <div class="c-more"><h2>More chapters</h2>
         <ul>

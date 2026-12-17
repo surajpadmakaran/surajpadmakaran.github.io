@@ -48,6 +48,7 @@ a.t-week:hover img{transform:none}
 <main id="main" class="bento">
 <section class="t w2 t-pagehead" style="--i:0"><h1>All chapters</h1><p>Cybersecurity in plain English. Pick who you&rsquo;re reading for, or browse them all. A new chapter every week.</p></section>
 <div class="t w2 t-segwrap" style="--i:1"><div class="seg" role="group" aria-label="Show chapters for"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="seniors" aria-pressed="false">Seniors</button><button type="button" data-filter="parents" aria-pressed="false">Parents</button><button type="button" data-filter="teens" aria-pressed="false">Teens</button><button type="button" data-filter="everyone" aria-pressed="false">Everyone</button><button type="button" data-filter="ai" aria-pressed="false">AI</button></div><p class="seg-count" aria-live="polite">Showing all 14 chapters</p></div>
+<a class="se-guide-strip" href="#subscribe">Free guide: Online Safety 101 <span aria-hidden="true">↓</span></a>
 <div id="chap-grid" style="display:contents"><a data-aud="Seniors Everyone" data-seg="seniors everyone" class="t w2 t-week" href="/posts/the-ad-at-the-top-isnt-the-company/" style="--i:2"><img src="/assets/chapters/the-ad-at-the-top-isnt-the-company.webp" alt="" width="970" height="650" loading="lazy" /><div class="txt"><span class="pill">For seniors</span><h2>The Ad at the Top Isn't the Company</h2><p>The first result on the page is not always the answer to your search. Sometimes it is an advert someone paid to put there — and sometimes the someone is a criminal wearing a trusted company's face.</p><p><time datetime="2026-12-12">Dec 12, 2026</time><span>10 min read</span></p></div></a>
 <article data-aud="AI" data-seg="ai" class="t w2 t-card" style="--i:3"><span class="aud">AI, simply explained</span><h3><a href="/posts/what-is-an-ai-agent/">AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</a></h3><p>The new AI tools do not just answer — they browse, book, buy and send on your behalf. Here is what an AI agent is, how it can be tricked by the pages it reads for you, and the rules for staying the one in charge.</p><div class="meta"><time datetime="2026-12-09">Dec 9, 2026</time><span>8 min read</span></div></article>
 <article data-aud="Everyone Seniors" data-seg="everyone seniors" class="t w2 t-card" style="--i:4"><span class="aud">For everyone</span><h3><a href="/posts/holiday-shopping-scams/">Holiday Shopping Scams: 5 Traps to Watch for Before You Pay</a></h3><p>December turns honest people into hurried shoppers — and hurried shoppers are exactly who the fake shop, the miracle price and the tearful charity appeal were built for. Five traps, and the calm habits that close every one of them.</p><div class="meta"><time datetime="2026-12-05">Dec 5, 2026</time><span>11 min read</span></div></article>
@@ -64,25 +65,29 @@ a.t-week:hover img{transform:none}
 <article data-aud="Everyone Seniors" data-seg="everyone seniors" class="t w2 t-card" style="--i:15"><span class="aud">For everyone</span><h3><a href="/posts/kev-catalog-trails-attackers/">The Warning List Arrives Late. Don&#x27;t Wait for It.</a></h3><p>The US government keeps a list of software flaws that criminals are confirmed to be using. In October, attackers moved on one flaw within two hours — and the official list caught up eight days later. That gap is not just a problem for IT departments. It lives in every phone and laptop at home.</p><div class="meta"><time datetime="2026-10-21">Oct 21, 2026</time><span>5 min read</span></div></article></div>
 <p class="sx-empty" id="chap-empty" hidden>No chapters for this reader yet. Try All.</p>
 <section class="t w2 t-note" style="--i:3"><p>Free guide when you subscribe: <a href="/for-seniors/">Seniors</a>, <a href="/for-parents/">Parents</a>, <a href="/for-teens/">Teens</a>, <a href="/for-everyone/">Everyone</a>.</p></section>
-<section class="t w2 t-letter" id="subscribe" aria-labelledby="sub-h"><h2 id="sub-h">The Saturday Letter</h2><p>One chapter every week, on cybersecurity or AI, in plain English, sent on Saturdays. Plus a short alert when a scam starts spreading. Your first letter includes a free Online Safety 101 guide.</p><form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="embeddable-subscribe-form ml-subscribe-form">
-<input type="hidden" name="ml-submit" value="1" />
-<input type="hidden" name="anticsrf" value="true" />
-<label for="bd-email">Enter your email</label>
-<input type="email" name="fields[email]" id="bd-email" required />
-<label for="bd-guide">Pick your free guide</label>
-<select name="fields[guide]" id="bd-guide" required>
-<option value="" disabled selected>Choose your free guide…</option>
-<option value="Senior Online Safety 101">Senior Online Safety 101</option>
-<option value="Parent Online Safety 101">Parent Online Safety 101</option>
-<option value="Teen Online Safety 101">Teen Online Safety 101</option>
-<option value="Online Safety 101">Online Safety 101</option>
-</select>
-<input type="submit" value="Subscribe" />
-<p class="bd-fallback">Form misbehaving? <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">Subscribe on the signup page instead</a></p>
-</form>
+<section class="se-form" id="subscribe" aria-labelledby="sf-h">
+  <h2 class="se-form__title" id="sf-h">Get a free safety guide</h2>
+  <p class="se-form__lede">Pick who it’s for and I’ll email it now. Then one plain-English chapter every Saturday.</p>
+  <form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="ml-subscribe-form" novalidate>
+    <input type="hidden" name="ml-submit" value="1" /><input type="hidden" name="anticsrf" value="true" />
+    <div class="se-field">
+      <label class="se-label" for="sf-email">Your email</label>
+      <input class="se-input" id="sf-email" type="email" name="fields[email]" autocomplete="email" placeholder="name@example.com" required />
+    </div>
+    <fieldset class="se-guides">
+      <legend>Pick your free guide</legend>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Senior Online Safety 101" required /> Seniors</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Parent Online Safety 101" /> Parents</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Teen Online Safety 101" /> Teens</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Online Safety 101" /> Online Safety 101</label>
+    </fieldset>
+    <button class="se-btn se-btn--primary se-btn--block" type="submit">Send me my free guide</button>
+    <p class="se-help">Free. No ads. Unsubscribe in one click.</p>
+  </form>
+</section>
 <script>
-document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var btn=f.querySelector('input[type=submit]');btn.disabled=true;btn.value='Sending…';fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.innerHTML='<p class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way — please check your inbox.</p>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.value='Subscribe';var n=document.createElement('p');n.className='bd-fallback';n.textContent='That did not go through — please try again, or use the signup page link below.';f.appendChild(n);});});});
-</script><p class="sx-small">Free. No ads. Unsubscribe in one click.</p></section>
+document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var email=f.querySelector('input[name="fields[email]"]');var btn=f.querySelector('button[type="submit"]');f.querySelectorAll('.se-error').forEach(function(n){n.remove();});email.classList.remove('is-error');email.removeAttribute('aria-invalid');email.removeAttribute('aria-describedby');var ok=true;if(!email.value||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){email.classList.add('is-error');email.setAttribute('aria-invalid','true');email.setAttribute('aria-describedby','sf-email-err');var p=document.createElement('p');p.className='se-error';p.id='sf-email-err';p.innerHTML='<strong>!</strong> That email doesn\'t look complete. Check for something like name@example.com';email.parentNode.appendChild(p);ok=false;}if(!f.querySelector('input[name="fields[guide]"]:checked')){var fs=f.querySelector('.se-guides');var p2=document.createElement('p');p2.className='se-error';p2.innerHTML='<strong>!</strong> Pick which guide you\'d like.';fs.appendChild(p2);ok=false;}if(!ok)return;btn.disabled=true;btn.textContent='Sending\u2026';f.setAttribute('aria-busy','true');fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.outerHTML='<div class="se-success" role="status"><h3>Check your inbox</h3><p>Your guide is on its way. If it isn\'t there in 5 minutes, look in Spam or Promotions.</p></div>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.textContent='Send me my free guide';f.removeAttribute('aria-busy');var n=document.createElement('p');n.className='se-error';n.innerHTML='That didn\'t go through. Please try again, or use the <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">signup page</a> instead.';f.appendChild(n);});});});
+</script>
 </main>
 <footer class="sx-footer">
   <div class="sx-footer-in">

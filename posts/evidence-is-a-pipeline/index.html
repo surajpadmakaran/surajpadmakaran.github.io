@@ -81,6 +81,7 @@
 <h1>Evidence Collection Is a Pipeline, Not a Fire Drill</h1>
 <p class="c-dek">If your audit evidence comes from screenshots taken the night before, you don&#x27;t have an evidence problem — you have an architecture problem. Here&#x27;s the fix.</p>
 <div class="c-by"><img src="/assets/img/portrait.webp" alt="" width="44" height="44" /><div><b>Suraj Padmakaran</b><div class="meta"><span>Sep 23, 2026</span><span>6 min read</span><span>Compliance</span><span class="view-counter" data-view-counter="/posts/evidence-is-a-pipeline/" data-kind="views"></span></div></div></div>
+<a class="se-guide-strip" href="#subscribe">Free guide: Online Safety 101 <span aria-hidden="true">↓</span></a>
 
 <div class="prose">
 <p>There is a ritual every compliance team knows: the audit is in three weeks, so someone spends two of them taking screenshots. Screenshots of settings, of logs, of consoles — hundreds of them, named things like <code>final_v2_REAL.png</code>, proving that a control existed at the moment the shutter clicked and at no verifiable moment before or since.</p><p>Auditors know it. We know it. The screenshot is the tribute we pay for not having built the pipeline.</p><h2>What 'evidence as a pipeline' means</h2><p>For most technical controls, the evidence an auditor wants already exists as data: a configuration state, a log, an API response, a ticket history. A pipeline simply collects it <strong>continuously, in the system's own format, with timestamps and provenance attached</strong> — and files it where the control says it should live.</p><ul><li><strong>Collect from the source.</strong> Pull the config, the policy state, the scan result — not a picture of it. Source data is re-checkable; a PNG is a claim.</li><li><strong>Timestamp and hash everything.</strong> An artifact that can prove when it was captured, and that it hasn't changed since, answers the auditor's second and third questions before they're asked.</li><li><strong>Map at collection time.</strong> Tag every artifact with its NIST 800-53 control — AC-2, CM-6, RA-5 — as it's gathered. Mapping evidence to controls in the eleventh hour is where good teams burn out.</li><li><strong>Fail loudly.</strong> When a collection job breaks, that should be an alert this week — not a discovery during fieldwork.</li></ul><h2>The quiet payoff</h2><p>The obvious win is audit week becoming boring. The bigger win is what continuous evidence does to the control environment itself: when collection is automatic, gaps surface in days instead of quarters. A control that drifts in March gets fixed in March, not confessed in November. You stop preparing for audits and start simply <em>being</em> ready — which, not coincidentally, is what FISMA and FedRAMP continuous monitoring were meant to be all along.</p><p class='signoff'>— S.P. · Start with your five most painful controls. The pipeline pattern generalizes faster than you'd expect.</p><p class='guide-offer'><strong>Free guides:</strong> the <em>Online Safety 101</em> guides are short, printable quick references for seniors, parents, teens and everyone — what to do in the moment a scam arrives, and who to call if it already happened. <a href='https://surajpadmakaran.com/#subscribe'>Subscribe and get a free guide</a> — pick the one your family needs.</p>
@@ -96,29 +97,29 @@
 </article></div>
 <div class="c-end">
 <a class="c-book" href="/#subscribe"><span class="bk-mini" aria-hidden="true"></span><span><b>My first book: a memoir about burnout and asking for help.</b> Coming 2027. Get early-reader updates.</span></a>
-<section class="c-letter" aria-labelledby="c-letter-h">
-<h2 id="c-letter-h">Get next Saturday’s chapter</h2>
-<p>One chapter a week, in plain English, plus a free Online Safety 101 guide.</p>
-<form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="embeddable-subscribe-form ml-subscribe-form">
-<input type="hidden" name="ml-submit" value="1" />
-<input type="hidden" name="anticsrf" value="true" />
-<label for="bd-email">Enter your email</label>
-<input type="email" name="fields[email]" id="bd-email" required />
-<label for="bd-guide">Pick your free guide</label>
-<select name="fields[guide]" id="bd-guide" required>
-<option value="" disabled selected>Choose your free guide…</option>
-<option value="Senior Online Safety 101">Senior Online Safety 101</option>
-<option value="Parent Online Safety 101">Parent Online Safety 101</option>
-<option value="Teen Online Safety 101">Teen Online Safety 101</option>
-<option value="Online Safety 101">Online Safety 101</option>
-</select>
-<input type="submit" value="Subscribe" />
-<p class="bd-fallback">Form misbehaving? <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">Subscribe on the signup page instead</a></p>
-</form>
-<script>
-document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var btn=f.querySelector('input[type=submit]');btn.disabled=true;btn.value='Sending…';fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.innerHTML='<p class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way — please check your inbox.</p>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.value='Subscribe';var n=document.createElement('p');n.className='bd-fallback';n.textContent='That did not go through — please try again, or use the signup page link below.';f.appendChild(n);});});});
-</script>
+<section class="se-form" id="subscribe" aria-labelledby="sf-h">
+  <h2 class="se-form__title" id="sf-h">Get the free Online Safety 101 guide</h2>
+  <p class="se-form__lede">Pick who it’s for and I’ll email it now. Then one plain-English chapter every Saturday.</p>
+  <form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="ml-subscribe-form" novalidate>
+    <input type="hidden" name="ml-submit" value="1" /><input type="hidden" name="anticsrf" value="true" />
+    <div class="se-field">
+      <label class="se-label" for="sf-email">Your email</label>
+      <input class="se-input" id="sf-email" type="email" name="fields[email]" autocomplete="email" placeholder="name@example.com" required />
+    </div>
+    <fieldset class="se-guides">
+      <legend>Pick your free guide</legend>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Senior Online Safety 101" required /> Seniors</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Parent Online Safety 101" /> Parents</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Teen Online Safety 101" /> Teens</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Online Safety 101" checked /> Online Safety 101</label>
+    </fieldset>
+    <button class="se-btn se-btn--primary se-btn--block" type="submit">Send me my free guide</button>
+    <p class="se-help">Free. No ads. Unsubscribe in one click.</p>
+  </form>
 </section>
+<script>
+document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var email=f.querySelector('input[name="fields[email]"]');var btn=f.querySelector('button[type="submit"]');f.querySelectorAll('.se-error').forEach(function(n){n.remove();});email.classList.remove('is-error');email.removeAttribute('aria-invalid');email.removeAttribute('aria-describedby');var ok=true;if(!email.value||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){email.classList.add('is-error');email.setAttribute('aria-invalid','true');email.setAttribute('aria-describedby','sf-email-err');var p=document.createElement('p');p.className='se-error';p.id='sf-email-err';p.innerHTML='<strong>!</strong> That email doesn\'t look complete. Check for something like name@example.com';email.parentNode.appendChild(p);ok=false;}if(!f.querySelector('input[name="fields[guide]"]:checked')){var fs=f.querySelector('.se-guides');var p2=document.createElement('p');p2.className='se-error';p2.innerHTML='<strong>!</strong> Pick which guide you\'d like.';fs.appendChild(p2);ok=false;}if(!ok)return;btn.disabled=true;btn.textContent='Sending\u2026';f.setAttribute('aria-busy','true');fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.outerHTML='<div class="se-success" role="status"><h3>Check your inbox</h3><p>Your guide is on its way. If it isn\'t there in 5 minutes, look in Spam or Promotions.</p></div>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.textContent='Send me my free guide';f.removeAttribute('aria-busy');var n=document.createElement('p');n.className='se-error';n.innerHTML='That didn\'t go through. Please try again, or use the <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">signup page</a> instead.';f.appendChild(n);});});});
+</script>
 <nav class="c-next" aria-label="More chapters"><a href="/posts/script-before-you-buy/"><small>Newer post</small>Learn to Script Before You Learn to Buy Tools</a></nav>
 <div class="c-more"><h2>More chapters</h2>
         <ul>

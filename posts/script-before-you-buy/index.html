@@ -90,6 +90,7 @@
 <li><strong>It transfers.</strong> PowerShell and Python follow you everywhere. A vendor's console is a dialect spoken in exactly one building.</li>
 </ul>
 </aside>
+<a class="se-guide-strip" href="#subscribe">Free guide: Online Safety 101 <span aria-hidden="true">↓</span></a>
 <div class="prose">
 <p>Picture a familiar scene: a polished vendor demo for a platform that will, among many other miracles, tidy up a routine reporting task — the kind of formatting and sorting work a team does by hand every week. The price tag is substantial. The demo is beautiful. And a capable engineer, watching it, realizes the same job could be scripted in an afternoon.</p><p>That moment holds one of the most durable lessons in this field: <strong>the scarcest skill in security isn't knowing tools — it's being able to build the small, specific thing your team actually needs.</strong> Platforms are rented capability. Scripting is owned capability.</p><h2>Why scripting compounds</h2><ul><li><strong>It fits your exact problem.</strong> No roadmap requests, no 'that's planned for Q3,' no workarounds shaped like someone else's priorities.</li><li><strong>It's inspectable.</strong> When an auditor asks how a number was produced, 'here is the script' is a complete answer. 'The platform does it' is the start of a long meeting.</li><li><strong>It transfers.</strong> PowerShell and Python follow you everywhere. A vendor's console is a dialect spoken in exactly one building.</li><li><strong>It's fast to value.</strong> Most security automation that matters is under two hundred lines. You can ship it this week, not next procurement cycle.</li></ul><h2>Where to start</h2><p>Don't start with a course. Start with the task you did manually this week that made you sigh. Automate that one thing, badly if necessary. Then the next. Within a year you'll have a personal library of small tools, a reputation as the person who makes problems disappear, and — this is the part nobody tells you — a completely different relationship with vendors. You stop buying out of helplessness and start buying only what's genuinely better than what you can build.</p><blockquote>Tools make you productive. Scripting makes you dangerous to hire away.</blockquote><p>Buy platforms for scale, for coverage, for the things that are truly hard. But learn to script first, so that every purchase is a choice — never a rescue.</p><p class='signoff'>— S.P. · My own starter kit: PowerShell for the Windows estate, Python for everything with an API.</p><p class='guide-offer'><strong>Free guides:</strong> the <em>Online Safety 101</em> guides are short, printable quick references for seniors, parents, teens and everyone — what to do in the moment a scam arrives, and who to call if it already happened. <a href='https://surajpadmakaran.com/#subscribe'>Subscribe and get a free guide</a> — pick the one your family needs.</p>
       </div>
@@ -104,29 +105,29 @@
 </article></div>
 <div class="c-end">
 <a class="c-book" href="/#subscribe"><span class="bk-mini" aria-hidden="true"></span><span><b>My first book: a memoir about burnout and asking for help.</b> Coming 2027. Get early-reader updates.</span></a>
-<section class="c-letter" aria-labelledby="c-letter-h">
-<h2 id="c-letter-h">Get next Saturday’s chapter</h2>
-<p>One chapter a week, in plain English, plus a free Online Safety 101 guide.</p>
-<form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="embeddable-subscribe-form ml-subscribe-form">
-<input type="hidden" name="ml-submit" value="1" />
-<input type="hidden" name="anticsrf" value="true" />
-<label for="bd-email">Enter your email</label>
-<input type="email" name="fields[email]" id="bd-email" required />
-<label for="bd-guide">Pick your free guide</label>
-<select name="fields[guide]" id="bd-guide" required>
-<option value="" disabled selected>Choose your free guide…</option>
-<option value="Senior Online Safety 101">Senior Online Safety 101</option>
-<option value="Parent Online Safety 101">Parent Online Safety 101</option>
-<option value="Teen Online Safety 101">Teen Online Safety 101</option>
-<option value="Online Safety 101">Online Safety 101</option>
-</select>
-<input type="submit" value="Subscribe" />
-<p class="bd-fallback">Form misbehaving? <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">Subscribe on the signup page instead</a></p>
-</form>
-<script>
-document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var btn=f.querySelector('input[type=submit]');btn.disabled=true;btn.value='Sending…';fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.innerHTML='<p class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way — please check your inbox.</p>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.value='Subscribe';var n=document.createElement('p');n.className='bd-fallback';n.textContent='That did not go through — please try again, or use the signup page link below.';f.appendChild(n);});});});
-</script>
+<section class="se-form" id="subscribe" aria-labelledby="sf-h">
+  <h2 class="se-form__title" id="sf-h">Get the free Online Safety 101 guide</h2>
+  <p class="se-form__lede">Pick who it’s for and I’ll email it now. Then one plain-English chapter every Saturday.</p>
+  <form action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe" method="post" class="ml-subscribe-form" novalidate>
+    <input type="hidden" name="ml-submit" value="1" /><input type="hidden" name="anticsrf" value="true" />
+    <div class="se-field">
+      <label class="se-label" for="sf-email">Your email</label>
+      <input class="se-input" id="sf-email" type="email" name="fields[email]" autocomplete="email" placeholder="name@example.com" required />
+    </div>
+    <fieldset class="se-guides">
+      <legend>Pick your free guide</legend>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Senior Online Safety 101" required /> Seniors</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Parent Online Safety 101" /> Parents</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Teen Online Safety 101" /> Teens</label>
+      <label class="se-guide"><input type="radio" name="fields[guide]" value="Online Safety 101" checked /> Online Safety 101</label>
+    </fieldset>
+    <button class="se-btn se-btn--primary se-btn--block" type="submit">Send me my free guide</button>
+    <p class="se-help">Free. No ads. Unsubscribe in one click.</p>
+  </form>
 </section>
+<script>
+document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var email=f.querySelector('input[name="fields[email]"]');var btn=f.querySelector('button[type="submit"]');f.querySelectorAll('.se-error').forEach(function(n){n.remove();});email.classList.remove('is-error');email.removeAttribute('aria-invalid');email.removeAttribute('aria-describedby');var ok=true;if(!email.value||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){email.classList.add('is-error');email.setAttribute('aria-invalid','true');email.setAttribute('aria-describedby','sf-email-err');var p=document.createElement('p');p.className='se-error';p.id='sf-email-err';p.innerHTML='<strong>!</strong> That email doesn\'t look complete. Check for something like name@example.com';email.parentNode.appendChild(p);ok=false;}if(!f.querySelector('input[name="fields[guide]"]:checked')){var fs=f.querySelector('.se-guides');var p2=document.createElement('p');p2.className='se-error';p2.innerHTML='<strong>!</strong> Pick which guide you\'d like.';fs.appendChild(p2);ok=false;}if(!ok)return;btn.disabled=true;btn.textContent='Sending\u2026';f.setAttribute('aria-busy','true');fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(j){if(j&&j.success){f.outerHTML='<div class="se-success" role="status"><h3>Check your inbox</h3><p>Your guide is on its way. If it isn\'t there in 5 minutes, look in Spam or Promotions.</p></div>';}else{throw new Error('rejected');}}).catch(function(){btn.disabled=false;btn.textContent='Send me my free guide';f.removeAttribute('aria-busy');var n=document.createElement('p');n.className='se-error';n.innerHTML='That didn\'t go through. Please try again, or use the <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">signup page</a> instead.';f.appendChild(n);});});});
+</script>
 <nav class="c-next" aria-label="More chapters"><a href="/posts/poam-is-not-a-spreadsheet-graveyard/"><small>Newer post</small>Your POA&amp;M Is Not a Spreadsheet Graveyard</a><a class="nx" href="/posts/evidence-is-a-pipeline/"><small>Older post</small>Evidence Collection Is a Pipeline, Not a Fire Drill</a></nav>
 <div class="c-more"><h2>More chapters</h2>
         <ul>
