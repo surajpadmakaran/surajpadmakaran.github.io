@@ -163,3 +163,5 @@ main>a.card .meta{font-size:14px;color:var(--muted);display:flex;gap:8px;flex-wr
 .aud-main>.se-form{margin:12px 0 0;width:100%}
 .aud-main>.bento{grid-column:1/-1}
 }
+/* Step 1 layout fix 4 (Dec 17, 2026): audience side column — intro card + memoir box fill the space beside the form */
+.aud-side .t-book{margin-top:12px}
