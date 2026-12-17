@@ -22,3 +22,6 @@
 .pg-chapters .se-card--featured{grid-column:1/-1}
 .pg-chapters .bento>.t-note{grid-column:1/-1}
 @media (max-width:759px){.pg-chapters .se-card{grid-column:1/-1}}
+.pg-chapters .bento>.t-book{grid-column:span 2}
+.pg-chapters .bento{align-items:stretch}
+.pg-chapters .se-card__meta{margin-top:auto;padding-top:var(--space-2)}
