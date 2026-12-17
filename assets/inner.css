@@ -155,3 +155,11 @@ main>a.card h3{font-size:28px;line-height:1.05;margin:8px 0}
 main>a.card p{color:var(--muted);margin:0 0 12px}
 main>a.card .read-link{font-weight:600;color:var(--teal);font-size:15px}
 main>a.card .meta{font-size:14px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+
+/* Step 1 layout fix 2 (Dec 17, 2026): audience pages — form beside the intro on desktop */
+@media(min-width:900px){
+.aud-main{display:grid;grid-template-columns:minmax(0,1fr) 520px;gap:8px 20px;max-width:1180px;margin:0 auto;padding:0 12px;align-items:start}
+.aud-main .page-hero{max-width:none;margin:0;padding:12px 0 0}
+.aud-main>.se-form{margin:12px 0 0;width:100%}
+.aud-main>.bento{grid-column:1/-1}
+}

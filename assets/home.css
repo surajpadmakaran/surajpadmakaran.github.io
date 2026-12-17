@@ -5,3 +5,10 @@
 .t-intro .sx-role{font-size:20px;color:var(--ink);max-width:34ch}
 .sx-guides-line{font-size:15px;color:var(--muted);margin:0}
 .sx-guides-line a{font-weight:600}
+
+/* Step 1 layout fix 2 (Dec 17, 2026): photo back beside the hero on desktop, form under the hero text */
+@media(min-width:900px){
+.bento>.t-intro{grid-column:1/3;grid-row:1/2}
+.bento>.t-photo{grid-column:3/-1;grid-row:1/span 2}
+.bento>.se-form{grid-column:1/3;grid-row:2;justify-self:stretch}
+}

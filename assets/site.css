@@ -204,3 +204,5 @@ a.t-week:hover img{transform:scale(1.04)}
 
 /* Step 1 layout fix (Dec 17, 2026): the subscribe form spans the full grid width inside .bento */
 .bento>.se-form{grid-column:1/-1;justify-self:center;width:100%}
+/* Step 1 layout fix 2 (Dec 17, 2026): standalone forms centre in <main> */
+main>.se-form{margin:28px auto 0}
