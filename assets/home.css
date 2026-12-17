@@ -17,3 +17,8 @@
 @media(min-width:900px){
 .pg-ai .bento>.se-form{grid-column:3/-1;grid-row:1;justify-self:stretch}
 }
+
+/* Step 2 (Dec 17, 2026): chapters card grid — featured spans full width, cards full-width on phones, note spans full width (no blanks) */
+.pg-chapters .se-card--featured{grid-column:1/-1}
+.pg-chapters .bento>.t-note{grid-column:1/-1}
+@media (max-width:759px){.pg-chapters .se-card{grid-column:1/-1}}
