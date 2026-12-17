@@ -201,3 +201,6 @@ a.t-week:hover img{transform:scale(1.04)}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.bk-front{transition:none}.t-book:hover .bk-front{transform:none}}
 .t-week .txt p :is(time,span){margin-right:10px}
+
+/* Step 1 layout fix (Dec 17, 2026): the subscribe form spans the full grid width inside .bento */
+.bento>.se-form{grid-column:1/-1;justify-self:center;width:100%}
