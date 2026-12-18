@@ -88,5 +88,17 @@ document.querySelectorAll('form.ml-subscribe-form').forEach(function(f){f.addEve
   </div>
 </footer>
 <script src="/assets/subscribe-popup.js?v=20261213" defer></script>
+<script>
+// Videos page behaviour (Dec 17, 2026): one video at a time, and playing one opens it full screen.
+document.querySelectorAll('video').forEach(function (v) {
+  v.addEventListener('play', function () {
+    document.querySelectorAll('video').forEach(function (o) { if (o !== v && !o.paused) o.pause(); });
+    try {
+      if (v.requestFullscreen) { var p = v.requestFullscreen(); if (p && p.catch) p.catch(function () {}); }
+      else if (v.webkitEnterFullscreen) { v.webkitEnterFullscreen(); }
+    } catch (e) {}
+  });
+});
+</script>
 </body>
 </html>
