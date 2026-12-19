@@ -1,0 +1,18 @@
+/* Edition 3. Explicit foregrounds across both families of templates. */
+body main .desk{grid-column:1/-1;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem 2rem;margin:clamp(20px,3vw,42px) 0;padding:clamp(18px,2.4vw,36px);border-block:1px solid #b7c4be;background:#eef3ef;color:#132538;align-items:start;text-align:left}
+body main .desk h2{grid-column:1/-1;margin:0;font:400 clamp(1.8rem,3vw,2.65rem)/1.12 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;color:#132538}
+body main .desk a,body .c-by a[rel=author]{display:inline-block;color:#153d50;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.21em;font-weight:600;overflow-wrap:anywhere;line-height:1.55}
+body main .desk a{padding:.45rem 0;min-height:44px;font-size:1.06rem}
+body main .desk a:hover{color:#006049;text-decoration-thickness:2px}
+body .c-by .credential{display:block;color:#304961;font:500 1rem/1.5 Geist,Arial,sans-serif;letter-spacing:normal}
+body .c-by>div{min-width:0;overflow-wrap:anywhere}
+body .aud-tabs a{color:#172745!important}
+body .aud-tabs a[aria-current=page]{background:#b8f1db!important;color:#142135!important}
+body :is(a,button,select,input,summary):focus-visible{outline:3px solid #1459bc!important;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+body .sxp-card{box-sizing:border-box;max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain}
+body .sxp-card .sxp-fine,body .sxp-card .sxp-form label{color:#364150}
+body .sxp-card .sxp-form select,body .sxp-card .sxp-form input{font-size:16px}
+body .se-form .se-error,body .se-form .mag-preview-status,body .se-form .se-success{background:#fff;color:#173345;padding:1rem;overflow-wrap:anywhere}
+body .se-form .se-error,body .se-form .se-error a{color:#851533}
+@media(max-width:560px){body .aud-tabs{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;height:auto!important;border-radius:18px!important}body .aud-tabs a{min-width:0;min-height:44px;display:grid;place-items:center;padding:6px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body *,body *::before,body *::after{transition-duration:0s!important;animation-duration:.001ms!important;animation-iteration-count:1!important}}
