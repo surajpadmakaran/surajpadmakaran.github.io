@@ -60,18 +60,32 @@
   + '</form>'
   + '<button class="sxp-no" type="button">No thanks</button>';
 
-  var shown = false;
+  var shown = false, prior, closed = false;
+  function focusable() {
+    return Array.from(card.querySelectorAll('a[href], button:not(:disabled), input:not([type=hidden]), select')).filter(function(el){return !el.disabled;});
+  }
   function mark() { try { localStorage.setItem(KEY, String(Date.now())); sessionStorage.setItem(KEY, "1"); } catch (e) {} }
   function close() {
+    if (closed) return;
+    closed = true;
+    card.inert = true;
+    if(prior && prior.isConnected) prior.focus({preventScroll:true});
     card.classList.remove("show"); back.classList.remove("show");
     setTimeout(function () { card.remove(); back.remove(); }, 280);
     document.removeEventListener("keydown", onKey);
   }
-  function onKey(e) { if (e.key === "Escape") close(); }
+  function onKey(e) { if (e.key === "Escape") return close();
+    if(e.key !== "Tab") return;
+    var els=focusable(), first=els[0], last=els[els.length-1];
+    if(!card.contains(document.activeElement) || (e.shiftKey && document.activeElement===first) || (!e.shiftKey && document.activeElement===last)){
+      e.preventDefault(); (e.shiftKey?last:first).focus();
+    } }
   function show() {
-    if (shown) return; shown = true; mark();
+    if (shown || document.hidden || location.hash === "#subscribe" || document.activeElement?.closest("form") || document.querySelector("form[aria-busy=true], .se-success") || Array.from(document.querySelectorAll("video[data-video-id]")).some(function(v){return !v.paused;})) return;
+    prior=document.activeElement;
+    shown = true; mark();
     document.head.appendChild(style);
-    document.body.appendChild(back); document.body.appendChild(card);
+    document.body.appendChild(back); document.body.appendChild(card); card.querySelector(".sxp-x").focus({preventScroll:true});
     requestAnimationFrame(function () { requestAnimationFrame(function () {
       card.classList.add("show"); back.classList.add("show");
     }); });
@@ -82,22 +96,26 @@
     card.querySelector("form").addEventListener("submit", function (e) {
       e.preventDefault();
       var form = e.target, btn = form.querySelector('button[type="submit"]');
+      if(btn.disabled || !form.reportValidity()) return;
+      var old=form.querySelector("[role=alert]");
+      if(old) old.remove();
+      var ctrl=new AbortController(), timer=setTimeout(function(){ctrl.abort();},20000);
       var label = btn.textContent;
       btn.disabled = true; btn.textContent = "Sending\u2026";
-      fetch(form.action, { method: "POST", body: new FormData(form) })
-        .then(function (r) { return r.json(); })
+      fetch(form.action, { method: "POST", body: new FormData(form), signal:ctrl.signal })
+        .then(function (r) { if(!r.ok) throw Error("HTTP"); return r.json(); })
         .then(function (j) {
           if (j && j.success) {
-            form.innerHTML = '<p class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way \u2014 please check your inbox.</p>';
-            setTimeout(close, 2500);
+            form.innerHTML = '<p role="status" tabindex="-1" class="ml-thanks"><strong>Thank you!</strong> Your free guide is on its way \u2014 please check your inbox.</p>';
+            if(!closed) form.querySelector(".ml-thanks").focus();
           } else { throw new Error("rejected"); }
         })
         .catch(function () {
           btn.disabled = false; btn.textContent = label;
           var n = document.createElement("p"); n.className = "sxp-fine";
           n.textContent = "That did not go through \u2014 please try again.";
-          form.appendChild(n);
-        });
+          n.setAttribute("role","alert"); form.appendChild(n);
+        }).finally(function(){clearTimeout(timer);});
     });
   }
 
