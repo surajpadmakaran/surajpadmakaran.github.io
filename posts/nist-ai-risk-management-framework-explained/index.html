@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+<script defer src="/assets/ga4.js?v=2026122001"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <title>NIST AI Risk Management Framework Explained Simply | Suraj Padmakaran</title>
+    <meta name="description" content="Learn the four NIST AI RMF functions—Govern, Map, Measure and Manage—with a practical example and a simple checklist for responsible AI use.">
+    <link rel="canonical" href="https://surajpadmakaran.com/posts/nist-ai-risk-management-framework-explained/">
+    
+    <meta property="og:description" content="Learn the four NIST AI RMF functions—Govern, Map, Measure and Manage—with a practical example and a simple checklist for responsible AI use.">
+    <meta property="og:type" content="article">
+    
+    
+    <meta property="og:image:alt" content="A woman in an office reviews paperwork at her desk beside a computer.">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="google-site-verification" content="JHg39EN6Q0Z2ERFFWdsvcEfnmvK2qFJT32i0jcmgyHM">
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    
+    <script data-goatcounter="https://surajpadmakaran.goatcounter.com/count" data-mag-live-src="//gc.zgo.at/count.js"></script>
+  
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+<link rel="stylesheet" href="/assets/site.css?v=2026121904">
+<link rel="stylesheet" href="/assets/inner.css?v=2026121904">
+    <meta property="og:site_name" content="Simply Explained by Suraj">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:author" content="Suraj Padmakaran">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "NIST AI Risk Management Framework, Explained Simply: Who's in Charge When AI Gets It Wrong?",
+  "description": "Learn the four NIST AI RMF functions—Govern, Map, Measure and Manage—with a practical example and a simple checklist for responsible AI use.",
+  "image": [
+    "https://surajpadmakaran.com/assets/magazine/photos/nist-ai-risk-management-framework-explained.webp"
+  ],
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": {
+    "@id": "https://surajpadmakaran.com/#suraj",
+    "@type": "Person",
+    "name": "Suraj Padmakaran",
+    "url": "https://surajpadmakaran.com/about/",
+    "jobTitle": "Cybersecurity GRC Analyst"
+  },
+  "publisher": {
+    "@type": "Person",
+    "@id": "https://surajpadmakaran.com/#suraj",
+    "name": "Suraj Padmakaran",
+    "url": "https://surajpadmakaran.com/about/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://surajpadmakaran.com/posts/nist-ai-risk-management-framework-explained/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Simply Explained by Suraj",
+    "url": "https://surajpadmakaran.com/"
+  },
+  "inLanguage": "en",
+  "articleSection": "AI governance",
+  "url": "https://surajpadmakaran.com/posts/nist-ai-risk-management-framework-explained/",
+  "@id": "https://surajpadmakaran.com/posts/nist-ai-risk-management-framework-explained/#article"
+}</script>
+<link rel="icon" type="image/svg+xml" href="/assets/brand/simply-explained-icon.svg">
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/brand/simply-explained-icon-256.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/magazine/magazine.css?v=20261219161214"><script src="/assets/magazine/motion.js?v=20261219161214"></script><meta name="twitter:description" content="Learn the four NIST AI RMF functions—Govern, Map, Measure and Manage—with a practical example and a simple checklist for responsible AI use.">
+<script src="/assets/signup.js?v=20261219161214" defer></script><link rel="stylesheet" href="/assets/reader.css?v=20261219161214"><meta property="og:title" content="NIST AI Risk Management Framework, Explained Simply: Who's in Charge When AI Gets It Wrong?"><meta name="twitter:title" content="NIST AI Risk Management Framework, Explained Simply: Who's in Charge When AI Gets It Wrong?"><meta property="og:image" content="https://surajpadmakaran.com/assets/magazine/photos/nist-ai-risk-management-framework-explained.webp"><meta name="twitter:image" content="https://surajpadmakaran.com/assets/magazine/photos/nist-ai-risk-management-framework-explained.webp"><meta property="og:url" content="https://surajpadmakaran.com/posts/nist-ai-risk-management-framework-explained/"><link rel="preload" href="/assets/edition/Fraunces_400Regular.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="/assets/edition/issue.css?v=20261219161214"><script src="/assets/edition/issue.js?v=20261219161214" defer></script><style>/* Article-specific layout for the long title and comparison table. */
+.se-root .mag-article .mag-hero h1{font-size:clamp(34px,4.65vw,72px)!important;max-width:19ch!important}
+.se-root .mag-article .mag-hero .mag-hero-copy{max-width:62rem}
+.se-root .mag-article .mag-hero .c-dek{max-width:68ch}
+.rmf-table{max-width:100%;overflow-x:auto;margin:1.4em 0;border:1px solid #c9c5d2;border-radius:8px}
+.rmf-table table{border-collapse:collapse;width:100%;font-size:.86em;line-height:1.5;table-layout:fixed}
+.rmf-table :is(th,td){text-align:left;vertical-align:top;padding:.72em .65em;border-bottom:1px solid #d9d5df;overflow-wrap:break-word}
+.rmf-table thead{background:#ece8f7}.rmf-table tbody th{width:24%;font-weight:700}.rmf-table tr:last-child :is(th,td){border-bottom:0}
+.rmf-table thead th:first-child{width:24%}
+@media(max-width:700px){.se-root .mag-article .mag-hero h1{font-size:clamp(32px,8.7vw,46px)!important;max-width:none!important}.se-root .mag-article .mag-hero .mag-hero-copy{padding:25px 22px}.rmf-table table{font-size:.75em}.rmf-table :is(th,td){padding:.58em .42em}}
+</style><style>@media(max-width:700px){.se-root .mag-article .mag-hero .mag-hero-copy{padding-bottom:77px}}</style></head>
+<body>
+<a class="sx-skip" href="#main">Skip to content</a><div class="prog" aria-hidden="true"></div>
+<header class="ed"><div class="ed-top"><div class="ed-tools"><button data-open="menu4" aria-label="Open menu"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M1 6H23M1 12H23M1 18H23"></path></svg> <span>Menu</span></button><button class="search4" data-open="find4" aria-label="Search articles"><svg viewbox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="8"></circle><path d="M16 16L22 22"></path></svg></button></div><a class="ed-logo" href="/" aria-label="Simply Explained by Suraj home"><img alt="" src="/assets/brand/simply-explained-icon.svg"><img alt="Simply Explained" src="/assets/brand/simply-explained-wordmark.svg"><em>by Suraj</em></a><a class="ed-sub" href="/#subscribe">Subscribe</a></div><nav class="ed-links" aria-label="Main"><a href="/chapters/">Chapters</a><button data-open="readers4">Who it’s for ⌄</button><a href="/ai/">AI</a><a href="/field-notes/">Field Notes</a><a href="/videos/">Videos</a><a href="/about/">About</a></nav></header><dialog class="ed-dialog" id="menu4" aria-label="Menu"><div class="dialog-top">Menu<button data-close aria-label="Close">×</button></div><div class="dialog-list"><button data-open="find4">Search all stories →</button><a href="/chapters/">Chapters</a><button data-open="readers4">Who it’s for ⌄</button><a href="/ai/">AI</a><a href="/field-notes/">Field Notes</a><a href="/videos/">Videos</a><a href="/about/">About</a></div></dialog><dialog class="ed-dialog" id="readers4" aria-label="Who it’s for"><div class="dialog-top">Who it’s for<button data-close aria-label="Close">×</button></div><div class="dialog-list"><a href="/for-seniors/">Seniors</a><a href="/for-parents/">Parents</a><a href="/for-teens/">Teens</a><a href="/for-everyone/">Everyone</a></div></dialog><dialog class="ed-dialog" id="find4" aria-label="Search stories"><div class="dialog-top">Search stories<button data-close aria-label="Close">×</button></div><div class="dialog-list"><input type="search" aria-label="Search all titles" placeholder="Try passwords" autofocus><p role="status"></p><a href="/posts/nist-ai-risk-management-framework-explained/" aria-current="page">NIST AI Risk Management Framework, Explained Simply: Who's in Charge When AI Gets It Wrong?</a><a href="/posts/evidence-is-a-pipeline/">Evidence Collection Is a Pipeline, Not a Fire Drill</a><a href="/posts/holiday-shopping-scams/">Holiday Shopping Scams: 5 Traps to Watch for Before You Pay</a><a href="/posts/http2shell-brotli-flaw/">The Flaw Was Hiding in the Compression Library</a><a href="/posts/is-it-safe-to-let-ai-shop-for-you/">Is It Safe to Let AI Shop for You?</a><a href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/">Is It Safe to Paste Work Documents Into ChatGPT? A Compliance Specialist's Checklist</a><a href="/posts/kev-catalog-trails-attackers/">The Warning List Arrives Late. Don't Wait for It.</a><a href="/posts/passwords-you-can-actually-live-with/">Passwords You Can Actually Live With</a><a href="/posts/poam-is-not-a-spreadsheet-graveyard/">Your POA&amp;M Is Not a Spreadsheet Graveyard</a><a href="/posts/ransomware-front-door/">Ransomware Still Walks In Through the Front Door</a><a href="/posts/script-before-you-buy/">Learn to Script Before You Learn to Buy Tools</a><a href="/posts/the-ad-at-the-top-isnt-the-company/">The Ad at the Top Isn't the Company</a><a href="/posts/the-call-that-isnt-your-bank/">The Call That Isn't Your Bank</a><a href="/posts/the-first-hour-after-a-scam-call/">Just Had a Scam Call? What to Do in the First Hour</a><a href="/posts/the-teammate-who-isnt-twelve/">The Teammate Who Isn't Twelve</a><a href="/posts/thirty-minutes-to-ninety-seconds/">Find the Task Everyone Silently Suffers Through</a><a href="/posts/two-locks-on-the-front-door/">Two Locks on the Front Door</a><a href="/posts/usps-couldnt-deliver-your-package-text/">“USPS Couldn’t Deliver Your Package” Text? The Redelivery Fee Is a Scam</a><a href="/posts/what-is-an-ai-agent/">AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</a><a href="/posts/your-grandchilds-first-account/">How to Set Up a Child’s First Phone, Tablet or Game Account Safely</a></div></dialog><main id="main" class="mag-article"><section class="mag-hero " aria-labelledby="mag-title" data-mag-motion=""><!--Pexels stock footage by RDNE Stock project, video 6173165, https://www.pexels.com/video/a-woman-sitting-at-a-desk-with-papers-and-a-laptop-6173165/ ; https://www.pexels.com/license/ ; accessed Dec 24, 2026. Real footage, illustrative only; no endorsement implied.--><img class="mag-poster" src="/assets/magazine/photos/nist-ai-risk-management-framework-explained.webp" alt="A woman in an office reviews paperwork at her desk beside a computer." width="1280" height="720" fetchpriority="high"><video data-src="/assets/magazine/footage/article-nist-ai-risk-management-framework-explained.mp4" data-hd="/assets/magazine/footage/article-nist-ai-risk-management-framework-explained-hd.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><div class="mag-hero-copy"><p class="c-kick">AI, simply explained</p>
+<h1 id="mag-title">NIST AI Risk Management Framework, Explained Simply: Who's in Charge When AI Gets It Wrong?</h1>
+<p class="c-dek">AI can save an organisation hours of work. But before it answers a customer, recommends a decision or touches sensitive information, somebody must decide what it is allowed to do, how to check its work, and what happens when it gets things wrong. NIST's AI Risk Management Framework gives us four useful ways to ask those questions.</p>
+</div><button class="mag-film-toggle" type="button" hidden>Play background</button></section><div class="c-wrap"><aside class="c-seg"><p class="c-seg-h">More chapters for</p><nav class="seg seg-side" aria-label="Chapters by reader"><a href="/chapters/?for=all">All</a><a href="/chapters/?for=seniors">Seniors</a><a href="/chapters/?for=parents">Parents</a><a href="/chapters/?for=teens">Teens</a><a href="/chapters/?for=everyone">Everyone</a><a href="/chapters/?for=ai" aria-current="page">AI</a></nav></aside><article class="c-body">
+<div class="c-by"><img src="/assets/img/portrait.webp" alt="" width="44" height="44"><div><b><a rel="author" href="/about/">Suraj Padmakaran</a></b><span class="credential">GRC analyst · CISA, CRISC</span><div class="meta"><span>Dec 24, 2026</span><span>7 min read</span><span>AI governance</span><span class="view-counter" data-view-counter="/posts/nist-ai-risk-management-framework-explained/" data-kind="views"></span></div></div></div>
+
+<div class="prose"><p>Imagine a small company with a busy customer-service team.</p>
+<p>The manager introduces an AI assistant to help answer emails. It reads the company's policies, drafts a reply and gives the employee a head start. In a few minutes, the team can deal with the sort of backlog that usually follows a long weekend.</p>
+<p>Then one afternoon, the assistant writes a reply promising a refund that the company never agreed to. The employee trusts the wording and sends it.</p>
+<p>Who is responsible? The software company? The employee? The manager who decided to use the tool? And what would stop the same mistake from happening tomorrow?</p>
+<p>This is a fictional example. But the questions behind it are exactly where AI governance begins. Buying an AI tool is easy. Making sure it does the job you intended — without creating new problems — is a different kind of work.</p>
+<h2>What is the NIST AI Risk Management Framework?</h2>
+<p>NIST is the US National Institute of Standards and Technology. In January 2023, it published the <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10">Artificial Intelligence Risk Management Framework, version 1.0</a>, usually shortened to AI RMF.</p>
+<p>Think of it as a guide for deciding how to use AI responsibly, not a piece of software that makes AI safe for you. It helps organisations consider benefits, risks and impacts when they build, buy, deploy or use an AI system.</p>
+<p>The framework itself is voluntary. It is not a law, a certification, or a promise that an AI system is safe. Other legal, contractual and organisational requirements may apply separately.</p>
+<p>The published framework's core has four functions: <strong>Govern, Map, Measure and Manage.</strong> They work together throughout the life of an AI system. They are not four boxes to tick once and forget.</p>
+<p>Let's use the customer-service assistant to make them practical.</p>
+<h2>1. Govern — Who sets the rules?</h2>
+<p>Before the assistant answers a single email, somebody needs to own the decision to use it.</p>
+<p>The company decides the assistant may draft answers, but it cannot send messages, issue refunds or change a customer account. It names the manager who owns the service and makes clear that employees must review replies against the approved policy.</p>
+<p>It also decides which information is permitted in the tool, who may use it, how a mistake is reported and who can pause the service.</p>
+<p>That is governance. The important part isn't the policy document sitting in a folder. It is whether the people using the tool know where the boundaries are and have the authority to act when those boundaries are crossed.</p>
+<p><strong>Ask:</strong> Who is accountable, what is permitted, and what is off-limits?</p>
+<h2>2. Map — Understand what could go wrong</h2>
+<p>Now look at the work the assistant is being asked to do.</p>
+<p>What information will it read? What can it produce? Who will rely on its answer? What happens to the customer if it is wrong?</p>
+<p>For our company, a wrong opening-hours answer might be inconvenient. A false refund promise might cost money. An answer that accidentally includes another customer's details could cause much more serious harm.</p>
+<p>The same AI tool can therefore carry different risks depending on its task and the information it handles.</p>
+<p>Map the intended use, the people affected, the data involved and the consequences of failure. Ask whether AI is even needed for the task. Sometimes a simple search or a well-written template is the better answer.</p>
+<p><strong>Ask:</strong> What are we using AI for, who is affected, and what could happen if it fails?</p>
+<h2>3. Measure — Don't assume. Test.</h2>
+<p>An assistant may sound confident even when it is wrong. NIST's <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">Generative AI Profile</a> identifies confidently presented false information as a risk, sometimes called hallucination or confabulation.</p>
+<p>The company should therefore test the assistant using realistic, non-sensitive examples before relying on it.</p>
+<p>Try a straightforward request, an unusual return policy, a question the assistant cannot answer and a case in which it should refer the customer to a person. Check whether the draft matches the approved source. Look for missing facts, unsupported promises, inappropriate disclosures and failures to escalate.</p>
+<p>Document what happened. Decide what acceptable performance looks like for this use case and test again when the tool, the policies or the way it is used changes.</p>
+<p>A useful test tells you something about the real job. A demonstration designed to make the software look good does not.</p>
+<p><strong>Ask:</strong> What evidence shows that the assistant behaves as intended, including when it is unsure?</p>
+<h2>4. Manage — Act on what you find</h2>
+<p>Testing has found that the assistant sometimes invents exceptions to the refund policy. What now?</p>
+<p>The company could restrict it to approved policy documents, route refund and privacy-sensitive questions to a person, or disable that category of reply entirely. If the risk remains too high, it should not use the assistant for that activity.</p>
+<p>Once the system is in use, the team monitors mistakes, records incidents, updates the safeguards and checks that the safeguards still work. Someone must be able to stop or revise the system when its performance changes.</p>
+<p>This is where a risk assessment becomes useful. A list of problems is not protection unless somebody makes a decision and follows through.</p>
+<p><strong>Ask:</strong> What will we change, who will do it, and when will we check again?</p>
+<h2>The four functions at a glance</h2>
+<div class="rmf-table" role="region" aria-label="Four AI RMF functions" tabindex="0"><table><thead><tr><th scope="col">Function</th><th scope="col">Plain-English question</th><th scope="col">A useful record</th></tr></thead><tbody><tr><th scope="row">Govern</th><td>Who is in charge?</td><td>Owner and rules of use</td></tr><tr><th scope="row">Map</th><td>What are we doing, and what could go wrong?</td><td>Use-case description and risk list</td></tr><tr><th scope="row">Measure</th><td>What does the evidence say?</td><td>Test results and limitations</td></tr><tr><th scope="row">Manage</th><td>What are we doing about the risk?</td><td>Decisions, safeguards and monitoring</td></tr></tbody></table></div>
+<p>Governance does not end after the first row. It supports the other three functions throughout the process. Nor does good AI governance mean simply counting how many answers were correct: it considers reliability, safety, security, accountability, understandable behaviour, privacy and harmful bias in the specific context of use. See <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf">AI RMF 1.0, sections 3 and 5</a>.</p>
+<h2>Try it with one AI tool this week</h2>
+<p>You do not need to start with an expensive governance platform. Pick one tool and one task and write down:</p>
+<ul><li>Who owns this use of AI, and what decisions require a person?</li><li>What is the intended task, and what information can the tool access?</li><li>What are the most serious consequences if the output is wrong?</li><li>What examples will you test, and what counts as a failed test?</li><li>What safeguards are needed before use, and who can pause it?</li><li>When will you review the system again?</li></ul>
+<p>This is a practical starting exercise, not an official NIST compliance checklist. Follow your employer's approved AI policies; do not put confidential data into unauthorised tools to run the exercise.</p>
+<h2>A note on the current framework</h2>
+<p>This lesson explains the published AI RMF 1.0. NIST released a proposed update on December 9, 2026, and its <a href="https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-development-request-information">development page</a> lists the public comment deadline as February 8, 2027. That update is a draft, not the final replacement for version 1.0. NIST's companion <a href="https://www.nist.gov/itl/ai-risk-management-framework/nist-ai-rmf-playbook">AI RMF 1.0 Playbook</a> is also a useful starting point for applying the guidance.</p>
+<h2>Before you close this chapter</h2>
+<p>The most important question about AI is not always how intelligent it is. It is what happens when it makes a mistake.</p>
+<p>A capable assistant can carry out a lot of work. But responsibility is not something you can hand over with a login.</p>
+<p><strong>Delegate the work. Keep the responsibility.</strong></p>
+<p class="signoff">— S.P. · From <em>AI, Simply Explained</em> — a series from Simply Explained by Suraj.</p>
+<p class="guide-offer">New here? This chapter follows <a href="https://surajpadmakaran.com/posts/what-is-an-ai-agent/">AI Agents, Explained Simply</a> and <a href="https://surajpadmakaran.com/posts/is-it-safe-to-let-ai-shop-for-you/">Is It Safe to Let AI Shop for You?</a>. <a href="https://surajpadmakaran.com/ai/#subscribe">Subscribe for the next chapter</a>.</p>
+<p class="disclaimer">Educational guidance only. This is not a legal opinion or certification of any AI system.</p></div><aside class="desk"><h2>Further reading</h2><div><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI Risk Management Framework</a></div><div><a href="https://www.nist.gov/itl/ai-risk-management-framework/nist-ai-rmf-playbook">NIST AI RMF Playbook</a></div></aside><div class="brand-block">
+        <img class="bb-mark" src="/assets/brand/simply-explained-icon-256.png" alt="Simply Explained logo" width="42" height="42">
+        <div>
+          <div class="bb-name">Simply Explained by Suraj</div>
+          <div class="bb-line">AI, explained simply · A new chapter every week</div>
+          <a href="/#subscribe">Subscribe for the next chapter →</a>
+        </div>
+      </div>
+</article></div>
+</main><div class="c-end">
+<a class="c-book" href="/#subscribe"><span class="bk-mini" aria-hidden="true"></span><span><b>My first book: a memoir about burnout and asking for help.</b> Coming 2027. Join the Saturday Letter.</span></a>
+<section class="c-letter" aria-labelledby="c-letter-h">
+<h2 id="c-letter-h">Get next Saturday’s chapter</h2>
+<p>One chapter a week, in plain English, plus a free Online Safety 101 guide.</p>
+<form method="post" class="embeddable-subscribe-form ml-subscribe-form" data-mag-action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe">
+<input type="hidden" name="ml-submit" value="1">
+<input type="hidden" name="anticsrf" value="true">
+<label for="bd-email">Enter your email</label>
+<input type="email" name="fields[email]" id="bd-email" required>
+<label for="bd-guide">Pick your free guide</label>
+<select name="fields[guide]" id="bd-guide" required>
+<option value="" disabled selected>Choose your free guide…</option>
+<option value="Senior Online Safety 101">Senior Online Safety 101</option>
+<option value="Parent Online Safety 101">Parent Online Safety 101</option>
+<option value="Teen Online Safety 101">Teen Online Safety 101</option>
+<option value="Online Safety 101">Online Safety 101</option>
+</select>
+<input type="submit" value="Subscribe" disabled>
+<p class="bd-fallback">Form misbehaving? <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">Subscribe on the signup page instead</a></p>
+</form>
+
+</section>
+<nav class="c-next" aria-label="More chapters"></nav>
+<div class="c-more"><h2>More from AI, Simply Explained</h2>
+        <ul>
+<li><a href="/posts/what-is-an-ai-agent/">AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</a><span>Dec 9, 2026</span></li>
+<li><a href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/">Is It Safe to Paste Work Documents Into ChatGPT? A Compliance Specialist's Checklist</a><span>Dec 1, 2026</span></li>
+<li><a href="/ai/">All chapters in this series</a><span>AI, simply explained</span></li>
+        </ul>
+        <p><a href="/">Back to the homepage →</a></p></div>
+</div>
+<footer class="sx-footer">
+  <div class="sx-footer-in">
+    <div>
+      <h2>Suraj Padmakaran</h2>
+      <p>Security, compliance and AI explained in plain English by Suraj Padmakaran. A new chapter every week, sourced from FBI, FTC, CISA and NIST guidance. Free, no ads.</p>
+    </div>
+    <div>
+      <h3>Read</h3>
+      <ul><li><a href="/chapters/">All chapters</a></li><li><a href="/ai/">AI, simply explained</a></li><li><a href="/for-seniors/">For seniors</a></li><li><a href="/for-parents/">For parents</a></li><li><a href="/for-teens/">For teens</a></li><li><a href="/for-everyone/">For everyone</a></li></ul>
+    </div>
+    <div>
+      <h3>More</h3>
+      <ul><li><a href="/videos/">Videos</a></li><li><a href="/field-notes/">Field notes for practitioners</a></li><li><a href="/about/">About Suraj</a></li><li><a href="https://www.linkedin.com/in/surajpadmakaran" rel="noopener">LinkedIn</a></li><li><a href="/feed.xml">RSS feed</a></li></ul>
+    </div>
+    <p class="sx-legal">© 2026 Suraj Padmakaran. All views are the author’s own and do not represent any employer.</p>
+  </div>
+</footer>
+<script data-mag-live-src="/assets/subscribe-popup.js?v=20261219161214"></script>
+<script>
+(function(){var bar=document.querySelector('.prog');function p(){var d=document.documentElement,max=d.scrollHeight-innerHeight;bar.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';}addEventListener('scroll',p,{passive:true});p();})();
+</script>
+</body>
+</html>

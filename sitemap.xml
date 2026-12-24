@@ -161,4 +161,10 @@
   </url>
   <url><loc>https://surajpadmakaran.com/chapters/</loc></url>
   <url><loc>https://surajpadmakaran.com/ai/</loc></url>
+  <url>
+    <loc>https://surajpadmakaran.com/posts/nist-ai-risk-management-framework-explained/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
