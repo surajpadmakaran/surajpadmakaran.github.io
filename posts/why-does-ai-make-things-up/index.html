@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+<script defer src="/assets/ga4.js?v=2026122001"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <title>Why Does AI Make Things Up? How to Check an Answer | Suraj Padmakaran</title>
+    <meta name="description" content="Why AI hallucinations happen, what NIST means by confabulation, and three practical ways to verify AI answers before you trust them.">
+    <link rel="canonical" href="https://surajpadmakaran.com/posts/why-does-ai-make-things-up/">
+    
+    <meta property="og:description" content="Why AI hallucinations happen, what NIST means by confabulation, and three practical ways to verify AI answers before you trust them.">
+    <meta property="og:type" content="article">
+    
+    
+    <meta property="og:image:alt" content="A researcher checks an open book beside a laptop and reference books at a library desk.">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="google-site-verification" content="JHg39EN6Q0Z2ERFFWdsvcEfnmvK2qFJT32i0jcmgyHM">
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    
+    <script data-goatcounter="https://surajpadmakaran.goatcounter.com/count" data-mag-live-src="//gc.zgo.at/count.js"></script>
+  
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+<link rel="stylesheet" href="/assets/site.css?v=2026121904">
+<link rel="stylesheet" href="/assets/inner.css?v=2026121904">
+    <meta property="og:site_name" content="Simply Explained by Suraj">
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:author" content="Suraj Padmakaran">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Why Does AI Make Things Up? How to Check an Answer Before You Trust It",
+  "description": "Why AI hallucinations happen, what NIST means by confabulation, and three practical ways to verify AI answers before you trust them.",
+  "image": [
+    "https://surajpadmakaran.com/assets/magazine/photos/why-does-ai-make-things-up.webp"
+  ],
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "author": {
+    "@id": "https://surajpadmakaran.com/#suraj",
+    "@type": "Person",
+    "name": "Suraj Padmakaran",
+    "url": "https://surajpadmakaran.com/about/",
+    "jobTitle": "Cybersecurity GRC Analyst"
+  },
+  "publisher": {
+    "@type": "Person",
+    "@id": "https://surajpadmakaran.com/#suraj",
+    "name": "Suraj Padmakaran",
+    "url": "https://surajpadmakaran.com/about/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://surajpadmakaran.com/posts/why-does-ai-make-things-up/"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Simply Explained by Suraj",
+    "url": "https://surajpadmakaran.com/"
+  },
+  "inLanguage": "en",
+  "articleSection": "AI literacy",
+  "url": "https://surajpadmakaran.com/posts/why-does-ai-make-things-up/",
+  "@id": "https://surajpadmakaran.com/posts/why-does-ai-make-things-up/#article"
+}</script>
+<link rel="icon" type="image/svg+xml" href="/assets/brand/simply-explained-icon.svg">
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/brand/simply-explained-icon-256.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/magazine/magazine.css?v=20261219161214"><script src="/assets/magazine/motion.js?v=20261219161214"></script><meta name="twitter:description" content="Why AI hallucinations happen, what NIST means by confabulation, and three practical ways to verify AI answers before you trust them.">
+<script src="/assets/signup.js?v=20261219161214" defer></script><link rel="stylesheet" href="/assets/reader.css?v=20261219161214"><meta property="og:title" content="Why Does AI Make Things Up? How to Check an Answer Before You Trust It"><meta name="twitter:title" content="Why Does AI Make Things Up? How to Check an Answer Before You Trust It"><meta property="og:image" content="https://surajpadmakaran.com/assets/magazine/photos/why-does-ai-make-things-up.webp"><meta name="twitter:image" content="https://surajpadmakaran.com/assets/magazine/photos/why-does-ai-make-things-up.webp"><meta property="og:url" content="https://surajpadmakaran.com/posts/why-does-ai-make-things-up/"><link rel="preload" href="/assets/edition/Fraunces_400Regular.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="/assets/edition/issue.css?v=20261219161214"><script src="/assets/edition/issue.js?v=20261219161214" defer></script><style>#main.mag-article .mag-hero h1{font-size:clamp(34px,4.6vw,68px);max-width:21ch}#main.mag-article .mag-hero .mag-hero-copy{max-width:62rem}#main.mag-article .mag-hero .c-dek{max-width:65ch}.ai-lesson{margin:2rem 0;padding:0;max-width:100%}.ai-lesson video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#14202c;border-radius:8px}.ai-lesson figcaption,.ai-lesson details{font-size:.88em;line-height:1.55;margin-top:.7rem}.ai-lesson summary{cursor:pointer}@media(max-width:700px){#main.mag-article .mag-hero h1{font-size:clamp(30px,8vw,43px);max-width:none}#main.mag-article .mag-hero .mag-hero-copy{padding:25px 22px 77px}}</style></head>
+<body>
+<a class="sx-skip" href="#main">Skip to content</a><div class="prog" aria-hidden="true"></div>
+<header class="ed"><div class="ed-top"><div class="ed-tools"><button data-open="menu4" aria-label="Open menu"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M1 6H23M1 12H23M1 18H23"></path></svg> <span>Menu</span></button><button class="search4" data-open="find4" aria-label="Search articles"><svg viewbox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="8"></circle><path d="M16 16L22 22"></path></svg></button></div><a class="ed-logo" href="/" aria-label="Simply Explained by Suraj home"><img alt="" src="/assets/brand/simply-explained-icon.svg"><img alt="Simply Explained" src="/assets/brand/simply-explained-wordmark.svg"><em>by Suraj</em></a><a class="ed-sub" href="/#subscribe">Subscribe</a></div><nav class="ed-links" aria-label="Main"><a href="/chapters/">Chapters</a><button data-open="readers4">Who it’s for ⌄</button><a href="/ai/">AI</a><a href="/field-notes/">Field Notes</a><a href="/videos/">Videos</a><a href="/about/">About</a></nav></header><dialog class="ed-dialog" id="menu4" aria-label="Menu"><div class="dialog-top">Menu<button data-close aria-label="Close">×</button></div><div class="dialog-list"><button data-open="find4">Search all stories →</button><a href="/chapters/">Chapters</a><button data-open="readers4">Who it’s for ⌄</button><a href="/ai/">AI</a><a href="/field-notes/">Field Notes</a><a href="/videos/">Videos</a><a href="/about/">About</a></div></dialog><dialog class="ed-dialog" id="readers4" aria-label="Who it’s for"><div class="dialog-top">Who it’s for<button data-close aria-label="Close">×</button></div><div class="dialog-list"><a href="/for-seniors/">Seniors</a><a href="/for-parents/">Parents</a><a href="/for-teens/">Teens</a><a href="/for-everyone/">Everyone</a></div></dialog><dialog class="ed-dialog" id="find4" aria-label="Search stories"><div class="dialog-top">Search stories<button data-close aria-label="Close">×</button></div><div class="dialog-list"><input type="search" aria-label="Search all titles" placeholder="Try passwords" autofocus><p role="status"></p><a aria-current="page" href="/posts/why-does-ai-make-things-up/">Why Does AI Make Things Up? How to Check an Answer Before You Trust It</a><a href="/posts/teen-money-mule-scam/">Your Teen’s “Easy Money” Job Could Be Moving Stolen Money</a><a href="/posts/nist-ai-risk-management-framework-explained/">NIST AI Risk Management Framework, Explained Simply: Who's in Charge When AI Gets It Wrong?</a><a href="/posts/evidence-is-a-pipeline/">Evidence Collection Is a Pipeline, Not a Fire Drill</a><a href="/posts/holiday-shopping-scams/">Holiday Shopping Scams: 5 Traps to Watch for Before You Pay</a><a href="/posts/http2shell-brotli-flaw/">The Flaw Was Hiding in the Compression Library</a><a href="/posts/is-it-safe-to-let-ai-shop-for-you/">Is It Safe to Let AI Shop for You?</a><a href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/">Is It Safe to Paste Work Documents Into ChatGPT? A Compliance Specialist's Checklist</a><a href="/posts/kev-catalog-trails-attackers/">The Warning List Arrives Late. Don't Wait for It.</a><a href="/posts/passwords-you-can-actually-live-with/">Passwords You Can Actually Live With</a><a href="/posts/poam-is-not-a-spreadsheet-graveyard/">Your POA&amp;M Is Not a Spreadsheet Graveyard</a><a href="/posts/ransomware-front-door/">Ransomware Still Walks In Through the Front Door</a><a href="/posts/script-before-you-buy/">Learn to Script Before You Learn to Buy Tools</a><a href="/posts/the-ad-at-the-top-isnt-the-company/">The Ad at the Top Isn't the Company</a><a href="/posts/the-call-that-isnt-your-bank/">The Call That Isn't Your Bank</a><a href="/posts/the-first-hour-after-a-scam-call/">Just Had a Scam Call? What to Do in the First Hour</a><a href="/posts/the-teammate-who-isnt-twelve/">The Teammate Who Isn't Twelve</a><a href="/posts/thirty-minutes-to-ninety-seconds/">Find the Task Everyone Silently Suffers Through</a><a href="/posts/two-locks-on-the-front-door/">Two Locks on the Front Door</a><a href="/posts/usps-couldnt-deliver-your-package-text/">“USPS Couldn’t Deliver Your Package” Text? The Redelivery Fee Is a Scam</a><a href="/posts/what-is-an-ai-agent/">AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</a><a href="/posts/your-grandchilds-first-account/">How to Set Up a Child’s First Phone, Tablet or Game Account Safely</a></div></dialog><main id="main" class="mag-article"><section class="mag-hero " aria-labelledby="mag-title" data-mag-motion=""><!--New Pexels footage 6550419 by Tima Miroshnichenko; https://www.pexels.com/video/man-taking-notes-from-a-book-6550419/ ; https://www.pexels.com/license/ ; illustrative only.--><img class="mag-poster" src="/assets/magazine/photos/why-does-ai-make-things-up.webp" alt="A researcher checks an open book beside a laptop and reference books at a library desk." width="1280" height="720" fetchpriority="high"><video data-src="/assets/magazine/footage/article-why-does-ai-make-things-up.mp4" data-hd="/assets/magazine/footage/article-why-does-ai-make-things-up-hd.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><div class="mag-hero-copy"><p class="c-kick">AI, simply explained</p>
+<h1 id="mag-title">Why Does AI Make Things Up? How to Check an Answer Before You Trust It</h1>
+<p class="c-dek">AI can sound certain even when it is wrong. Learn why that happens, what real cases teach us, and three practical ways to check an answer before you trust it.</p>
+</div><button class="mag-film-toggle" type="button" hidden>Play background</button></section><div class="c-wrap"><aside class="c-seg"><p class="c-seg-h">More chapters for</p><nav class="seg seg-side" aria-label="Chapters by reader"><a href="/chapters/?for=all">All</a><a href="/chapters/?for=seniors">Seniors</a><a href="/chapters/?for=parents">Parents</a><a href="/chapters/?for=teens">Teens</a><a href="/chapters/?for=everyone">Everyone</a><a href="/chapters/?for=ai" aria-current="page">AI</a></nav></aside><article class="c-body">
+<div class="c-by"><img src="/assets/img/portrait.webp" alt="" width="44" height="44"><div><b><a rel="author" href="/about/">Suraj Padmakaran</a></b><span class="credential">GRC analyst · CISA, CRISC</span><div class="meta"><span>Dec 30, 2026</span><span>5 min read</span><span>AI literacy</span><span class="view-counter" data-view-counter="/posts/why-does-ai-make-things-up/" data-kind="views"></span></div></div></div>
+
+<div class="prose"><p>If an AI answer matters, check it before you use it. Open the source it names, check important details against a reliable independent source, and ask a qualified professional before acting on high-stakes advice. A two-minute check is a good starting habit, not a guarantee.</p>
+<h2>A confident answer that was never true</h2>
+<p>Imagine a reader asking a chatbot when her local library closes on Sundays and what rule lets her renew a book twice.</p>
+<p>The answer comes back instantly. Neat paragraphs. A closing time. A rule, quoted in quotation marks, with a section number.</p>
+<p>She drives there on Sunday. The library is shut — it never opens on Sundays. On Monday the librarian checks: there is no such rule, and no such section. In this fictional example, the chatbot has produced a plausible answer rather than the right one.</p>
+<p>Nothing about the tone warned her. A made-up answer can sound just like a true one.</p>
+<h2>Why it happens: a model predicts text, rather than guarantees facts</h2>
+<p>A chatbot based on a large language model generates text one small piece at a time. Those pieces are called tokens — often words or parts of words. The model uses patterns learned during training and the context of your question to predict which pieces should come next.</p>
+<p>That is how it can explain a difficult idea, draft a useful letter or help you find the right question to ask. But a fluent answer is not the same as a verified one. When information is rare, recent or very specific, the model may produce something plausible that is wrong. It may also correctly say it does not know.</p>
+<p>Some AI assistants can search the web, retrieve documents or use other tools. Those features can help, but the model can still misread a source, supply an unsupported detail or cite the wrong page.</p>
+<p>The US National Institute of Standards and Technology (NIST) calls this <strong>confabulation</strong> in its <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=10">Generative AI Profile, NIST AI 600-1, July 2024, section 2.2</a>. NIST describes the risk of AI systems generating and confidently presenting false or erroneous content, including invented explanations and citations. You may also hear the word <em>hallucination</em>.</p>
+<p>Whatever you call it, confidence is not evidence.</p>
+<h2>Two real-world examples</h2>
+<p>In September 2024, the US Federal Trade Commission (FTC) <a href="https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay">took action against DoNotPay</a> over claims that its AI service could substitute for a human lawyer. The FTC alleged that the company had not tested whether its chatbot's output matched a human lawyer's level of expertise and had not hired or retained attorneys to test the accuracy of its law-related features.</p>
+<p>The FTC's final order, <a href="https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires">announced in February 2025</a>, included $193,000 in monetary relief and required the company to notify certain past subscribers about limitations of those features.</p>
+<p>The lesson is not that every AI-generated letter is wrong. It is that professional-looking output does not prove its accuracy.</p>
+<p>In another case, a federal judge in New York <a href="https://www.docketalarm.com/cases/New_York_Southern_District_Court/1--22-cv-01461/Mata_v._Avianca_Inc/docs/54.pdf?download=true">issued a sanctions order in Mata v. Avianca on June 22, 2023</a>. Lawyers had submitted court filings containing nonexistent judicial opinions produced by ChatGPT and continued defending them after their authenticity was questioned. Even a citation that looks like a real court case needs to be checked.</p>
+<figure class="ai-lesson"><video controls playsinline preload="none" data-video-id="why-does-ai-make-things-up" poster="/assets/videos/why-does-ai-make-things-up.jpg" src="/assets/videos/why-does-ai-make-things-up.mp4" aria-label="Confidence Is Not Evidence: Check an AI Answer"></video><figcaption><strong>Confidence Is Not Evidence: Check an AI Answer</strong> — 43-second captioned lesson: open the original source, check key details independently, and match the check to the stakes. All information appears on screen; no audio. <a href="/videos/">More short lessons →</a></figcaption><details><summary>Video transcript</summary><p>AI can sound sure even when it is wrong. Open the original source: does it exist and support the claim? Check hard details: verify names, dates, numbers and quotes independently. Match the check to the stakes: for money, health or law, ask a qualified professional. Check the facts, then decide. AI is a starting point; you make the final decision.</p></details></figure>
+<h2>Three practical steps: start with a two-minute check</h2>
+<p><strong>Step 1 — Open the source yourself.</strong> If the answer names a source, a law, a study or a link, go and look at it. Does the page exist? Is it really from the organisation named? Does it say what the AI claims? A citation you cannot verify is not evidence, however tidy it looks.</p>
+<p><strong>Step 2 — Check the hard details independently.</strong> Names, dates, numbers, prices, deadlines and quotes are easy places to start. Look them up using a trustworthy source independent of the AI: the official website reached directly, an original document, or a verified phone number. If sources disagree, investigate before acting.</p>
+<p><strong>Step 3 — Match the check to the stakes.</strong> For money, health, legal rights or other consequential decisions, treat an AI answer as a starting point for a conversation with a qualified professional — never the final word. Two minutes is not enough for every decision.</p>
+<p>One more habit helps: ask the AI, “What are you unsure about here, and what should I verify?” It may point out weak spots, but it can miss others. Use the answer to guide your check, not to replace it.</p>
+<h2>If this happened</h2>
+<p>If you have already acted on an AI answer that turned out to be wrong — sent a letter, paid a fee or missed a deadline — take a breath. Fluent answers can mislead careful people too.</p>
+<ol><li><strong>Stop the chain.</strong> Do not send, pay, sign or submit anything else based on the answer until you have verified it.</li><li><strong>Go to the original.</strong> Contact the real organisation using independently verified contact details. Ask what is actually true and what can still be corrected. Seek qualified help promptly if a deadline, health or legal issue is involved.</li><li><strong>If money moved, contact your bank, card issuer or payment provider immediately</strong> using a trusted number; ask what recovery or dispute options are available.</li><li><strong>If you shared sensitive information, act on the type of exposure.</strong> Change compromised and reused passwords, enable multifactor authentication, contact your financial institution about exposed account details, and use <a href="https://www.identitytheft.gov/">IdentityTheft.gov</a> for identity information exposure. See the FTC's <a href="https://consumer.ftc.gov/articles/what-do-if-you-were-scammed">recovery guidance</a>.</li><li><strong>Report suspected fraud or deceptive business claims</strong> to <a href="https://reportfraud.ftc.gov/">ReportFraud.ftc.gov</a>. Ordinary AI inaccuracies can also be reported to the tool provider.</li><li><strong>Tell one person.</strong> Share the checking habit with someone in your family.</li></ol>
+<h2>Before you close this chapter</h2>
+<ul><li>Treat AI answers as drafts, not verdicts.</li><li>Open sources and look for actual support for the claim.</li><li>Check important details against trustworthy independent evidence.</li><li>Match your verification to the potential harm; consult qualified professionals on high-stakes decisions.</li><li>Ask what is uncertain, then verify for yourself.</li></ul>
+<p>A chatbot can be a gifted talker. It can also be a useful research partner. Your job is not to stop using AI. Your job is to be the reader who checks.</p>
+<p><strong>Confidence is not evidence. Check the facts. Then decide.</strong></p>
+<p class="signoff">— S.P. · From <em>AI, Simply Explained</em> — a series from Simply Explained by Suraj.</p>
+<p class="disclaimer"><em>Educational information only; not legal, financial or medical advice. For decisions affecting your money, health or rights, consult a qualified professional.</em></p>
+<p class="guide-offer">Continue reading: <a href="/posts/nist-ai-risk-management-framework-explained/">NIST AI Risk Management Framework, Explained Simply</a> · <a href="/posts/what-is-an-ai-agent/">AI Agents, Explained Simply</a> · <a href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/">Is It Safe to Paste Work Documents Into ChatGPT?</a></p></div><aside class="desk"><h2>Further reading</h2><div><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">NIST Generative AI Profile</a></div><div><a href="https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay">FTC DoNotPay case</a></div><div><a href="/posts/nist-ai-risk-management-framework-explained/">NIST AI RMF, explained simply</a></div></aside><div class="brand-block">
+        <img class="bb-mark" src="/assets/brand/simply-explained-icon-256.png" alt="Simply Explained logo" width="42" height="42">
+        <div>
+          <div class="bb-name">Simply Explained by Suraj</div>
+          <div class="bb-line">AI, explained simply · A new chapter every week</div>
+          <a href="/#subscribe">Subscribe for the next chapter →</a>
+        </div>
+      </div>
+</article></div>
+</main><div class="c-end">
+<a class="c-book" href="/#subscribe"><span class="bk-mini" aria-hidden="true"></span><span><b>My first book: a memoir about burnout and asking for help.</b> Coming 2027. Join the Saturday Letter.</span></a>
+<section class="c-letter" aria-labelledby="c-letter-h">
+<h2 id="c-letter-h">Get next Saturday’s chapter</h2>
+<p>One chapter a week, in plain English, plus a free Online Safety 101 guide.</p>
+<form method="post" class="embeddable-subscribe-form ml-subscribe-form" data-mag-action="https://assets.mailerlite.com/jsonp/2871942/forms/206995865167988405/subscribe">
+<input type="hidden" name="ml-submit" value="1">
+<input type="hidden" name="anticsrf" value="true">
+<label for="bd-email">Enter your email</label>
+<input type="email" name="fields[email]" id="bd-email" required>
+<label for="bd-guide">Pick your free guide</label>
+<select name="fields[guide]" id="bd-guide" required>
+<option value="" disabled selected>Choose your free guide…</option>
+<option value="Senior Online Safety 101">Senior Online Safety 101</option>
+<option value="Parent Online Safety 101">Parent Online Safety 101</option>
+<option value="Teen Online Safety 101">Teen Online Safety 101</option>
+<option value="Online Safety 101">Online Safety 101</option>
+</select>
+<input type="submit" value="Subscribe" disabled>
+<p class="bd-fallback">Form misbehaving? <a href="https://preview.mailerlite.io/forms/2871942/206995865167988405/share" target="_blank" rel="noopener">Subscribe on the signup page instead</a></p>
+</form>
+
+</section>
+<nav class="c-next" aria-label="More chapters"></nav>
+<div class="c-more"><h2>More from AI, Simply Explained</h2>
+        <ul>
+<li><a href="/posts/what-is-an-ai-agent/">AI Agents, Explained Simply: What They Do, and What to Keep in Your Own Hands</a><span>Dec 9, 2026</span></li>
+<li><a href="/posts/is-it-safe-to-paste-work-documents-into-chatgpt/">Is It Safe to Paste Work Documents Into ChatGPT? A Compliance Specialist's Checklist</a><span>Dec 1, 2026</span></li>
+<li><a href="/ai/">All chapters in this series</a><span>AI, simply explained</span></li>
+        </ul>
+        <p><a href="/">Back to the homepage →</a></p></div>
+</div>
+<footer class="sx-footer">
+  <div class="sx-footer-in">
+    <div>
+      <h2>Suraj Padmakaran</h2>
+      <p>Security, compliance and AI explained in plain English by Suraj Padmakaran. A new chapter every week, sourced from FBI, FTC, CISA and NIST guidance. Free, no ads.</p>
+    </div>
+    <div>
+      <h3>Read</h3>
+      <ul><li><a href="/chapters/">All chapters</a></li><li><a href="/ai/">AI, simply explained</a></li><li><a href="/for-seniors/">For seniors</a></li><li><a href="/for-parents/">For parents</a></li><li><a href="/for-teens/">For teens</a></li><li><a href="/for-everyone/">For everyone</a></li></ul>
+    </div>
+    <div>
+      <h3>More</h3>
+      <ul><li><a href="/videos/">Videos</a></li><li><a href="/field-notes/">Field notes for practitioners</a></li><li><a href="/about/">About Suraj</a></li><li><a href="https://www.linkedin.com/in/surajpadmakaran" rel="noopener">LinkedIn</a></li><li><a href="/feed.xml">RSS feed</a></li></ul>
+    </div>
+    <p class="sx-legal">© 2026 Suraj Padmakaran. All views are the author’s own and do not represent any employer.</p>
+  </div>
+</footer>
+<script data-mag-live-src="/assets/subscribe-popup.js?v=20261219161214"></script>
+<script>
+(function(){var bar=document.querySelector('.prog');function p(){var d=document.documentElement,max=d.scrollHeight-innerHeight;bar.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';}addEventListener('scroll',p,{passive:true});p();})();
+</script>
+</body>
+</html>
